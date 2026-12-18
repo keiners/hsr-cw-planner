@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import type { DragEvent } from "react";
 import { loadGameData } from "./data";
 import type { Bond, Character, GameData, LineupLane } from "./types";
 
@@ -128,10 +129,13 @@ function App() {
     else setOffField((current) => [...current, id]);
   };
 
-  const handleDrop = (event: React.DragEvent<HTMLElement>, lane: LineupLane) => {
+  const handleDrop = (event: DragEvent<HTMLElement>, lane: LineupLane) => {
     event.preventDefault();
     const id = event.dataTransfer.getData("text/plain");
-    if (id) addCharacter(id, lane);
+    if (id) {
+      if (selectedIds.has(id)) moveCharacter(id, lane);
+      else addCharacter(id, lane);
+    }
   };
 
   const reset = () => {
@@ -322,7 +326,7 @@ function LineupLaneView({
   limit: number;
   characterById: Map<string, Character>;
   onRemove: (id: string) => void;
-  onDrop: (event: React.DragEvent<HTMLElement>, lane: LineupLane) => void;
+  onDrop: (event: DragEvent<HTMLElement>, lane: LineupLane) => void;
   onMove: (id: string, lane: LineupLane) => void;
 }) {
   const [dragOver, setDragOver] = useState(false);
