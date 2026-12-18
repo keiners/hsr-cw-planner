@@ -155,7 +155,8 @@ function App() {
   }
 
   const factionBonds = gameData.bonds.filter((bond) => bond.type === "faction" && bond.members.length > 0);
-  const schoolBonds = gameData.bonds.filter((bond) => bond.type === "school" && bond.members.length > 0);\n  const independentBonds = gameData.bonds.filter((bond) => bond.type === "independent" && bond.members.length > 0);
+  const schoolBonds = gameData.bonds.filter((bond) => bond.type === "school" && bond.members.length > 0);
+  const independentBonds = gameData.bonds.filter((bond) => bond.type === "independent" && bond.members.length > 0);
 
   return (
     <main className="page-shell">
@@ -213,6 +214,10 @@ function App() {
               <div className="bond-group-label school-label">SCHOOLS</div>
               <div className="bond-chips">
                 {schoolBonds.map((bond) => <BondFilter key={bond.id} bond={bond} selected={selectedBonds.includes(bond.id)} onToggle={toggleBond} />)}
+              </div>
+              <div className="bond-group-label school-label">INDEPENDENT</div>
+              <div className="bond-chips">
+                {independentBonds.map((bond) => <BondFilter key={bond.id} bond={bond} selected={selectedBonds.includes(bond.id)} onToggle={toggleBond} />)}
               </div>
             </div>
             {selectedBonds.length > 0 && <button className="clear-bonds" onClick={() => setSelectedBonds([])}>Clear bond filters</button>}
