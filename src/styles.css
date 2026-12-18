@@ -68,7 +68,7 @@ button { color: inherit; }
 .roster-divider { margin: 18px 0 10px; padding-top: 13px; border-top: 1px solid var(--line); color: #a49bbf; font-size: 9px; letter-spacing: .12em; }
 .roster-divider span:last-child { color: #77738e; letter-spacing: 0; font-weight: 400; }
 .character-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
-.character-card { position: relative; display: flex; min-width: 0; flex-direction: column; align-items: stretch; gap: 5px; overflow: hidden; border: 1px solid rgba(186,174,227,.14); border-radius: 7px; padding: 7px; background: linear-gradient(155deg,rgba(55,49,77,.6),rgba(26,25,42,.8)); text-align: left; cursor: grab; transition: border-color .15s, transform .15s, background .15s; }
+.character-card { position: relative; display: flex; min-width: 0; flex-direction: column; align-items: stretch; gap: 5px; overflow: visible; border: 1px solid rgba(186,174,227,.14); border-radius: 7px; padding: 7px; background: linear-gradient(155deg,rgba(55,49,77,.6),rgba(26,25,42,.8)); text-align: left; cursor: grab; transition: border-color .15s, transform .15s, background .15s; }
 .character-card:hover { border-color: #a58ce4; background: linear-gradient(155deg,rgba(82,67,116,.65),rgba(32,29,52,.95)); transform: translateY(-2px); }
 .character-placeholder { display: grid; place-items: center; aspect-ratio: 1.38; border-radius: 4px; color: #d9d0f5; background: radial-gradient(circle at 50% 30%, #6e6390, #302b46 72%); font-family: 'Barlow Condensed',sans-serif; font-size: 28px; font-weight: 600; letter-spacing: .05em; }
 .character-name { overflow: hidden; color: #f0edf8; font-size: 12px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
@@ -161,3 +161,57 @@ button { color: inherit; }
 .position-indicator.unknown::after { content:"?"; position:absolute; inset:0; display:grid; place-items:center; color:#fff; font-size:9px; font-weight:800; }
 .position-indicator.unknown i { opacity:.15; }
 .lineup-character .position-indicator { top:5px; right:5px; transform:scale(.9); transform-origin:top right; }
+
+
+/* Character hover/focus details. The same panel supports future role metadata. */
+.character-card, .lineup-character { z-index: 1; }
+.character-card:hover, .character-card:focus-visible,
+.lineup-character:hover, .lineup-character:focus-within { z-index: 20; }
+.character-details {
+  position: absolute;
+  top: calc(100% + 7px);
+  left: 50%;
+  z-index: 50;
+  display: none;
+  width: min(290px, calc(100vw - 36px));
+  max-height: min(390px, 65vh);
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid rgba(190,172,239,.42);
+  border-radius: 8px;
+  background: #171525;
+  box-shadow: 0 14px 35px rgba(0,0,0,.55);
+  color: #e9e3f5;
+  text-align: left;
+  white-space: normal;
+  transform: translateX(-50%);
+  cursor: default;
+}
+.character-card:hover .character-details,
+.character-card:focus-visible .character-details,
+.lineup-character:hover .character-details,
+.lineup-character:focus-within .character-details { display: block; }
+.character-details-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #bba9ec;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.character-details-heading span { color: #a59bbd; }
+.character-bond-detail + .character-bond-detail,
+.character-role-details { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.character-bond-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.character-bond-title strong { color: #f0eafa; font-size: 11px; }
+.bond-type-label { flex: 0 0 auto; color: #e3c38f; font-size: 9px; text-transform: capitalize; }
+.bond-type-label.school { color: #8bcbd8; }
+.bond-type-label.independent { color: #c4a5ed; }
+.character-bond-detail p { margin: 5px 0 0; color: #c4bdd2; font-size: 10px; line-height: 1.5; }
+.character-bond-thresholds { display: grid; gap: 4px; margin-top: 7px; }
+.character-bond-thresholds > div { display: grid; grid-template-columns: 20px 1fr; gap: 6px; color: #bcb4ce; font-size: 9px; line-height: 1.4; }
+.character-bond-thresholds > div > strong { color: #e2c28c; }
+.character-role-list { display: flex; flex-wrap: wrap; gap: 5px; }
+.character-role-list span { border: 1px solid rgba(142,194,210,.35); border-radius: 4px; padding: 3px 6px; color: #a8d8e2; font-size: 9px; }
+.lineup-character .character-details { left: 50%; }
