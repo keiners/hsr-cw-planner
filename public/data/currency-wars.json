@@ -438,7 +438,8 @@
         "phantasmoon-games",
         "astropolis-merchant-guild",
         "defender"
-      ]
+      ],
+      "positioning": "offField"
     },
     {
       "id": "phainon",
