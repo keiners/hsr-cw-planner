@@ -357,7 +357,9 @@ function LineupLaneView({
             </div>
           );
         })}
-        {ids.length < limit && <div className="drop-slot"><span>＋</span><small>Drop here</small></div>}
+        {Array.from({ length: limit - ids.length }, (_, index) => (
+          <div key={`empty-${index}`} className="drop-slot"><span>＋</span><small>Empty</small></div>
+        ))}
       </div>
     </section>
   );
