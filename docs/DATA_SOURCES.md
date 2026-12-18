@@ -28,8 +28,11 @@ The app loads `public/data/currency-wars.json` as plain JSON. Keep this file rea
 - `bonds[]`: stable `id`, `name`, `type`, `members`, `thresholds`, and effect descriptions.
 
 ## Positioning source
-- [Bilibili HSR Wiki â€” Currency Wars character list](https://wiki.biligame.com/sr/è§’è‰²ä¸€è§ˆï¼ˆè´§å¸ï¼‰) â€” character-by-character position assignments. The imported values map å‰å° to `onField`, åŽå° to `offField`, and å‰åŽå° to `both`.
-- Characters absent from that table remain without a positioning value. Do not infer missing assignments.
+- [Bilibili HSR Wiki — Currency Wars character list](https://wiki.biligame.com/sr/角色一览（货币）) — use the **入画奇航 (In-Paint Journey)** section for this version 4.7 season.
+- Each character page has separate positioning for 入画奇航 and 零和博弈 (Zero-Sum Game). Never use the Zero-Sum Game value for this dataset.
+- Map 前台 to `onField`, 后台 to `offField`, and 前后台 to `both`.
+- The main roster page has had stale snapshots. Prefer the character-specific page and verify the section heading before copying a position.
+- Characters without a verifiable In-Paint Journey position remain without a positioning value.
 
 ## Character role source
 - [Bilibili HSR Wiki — Currency Wars character list](https://wiki.biligame.com/sr/角色一览（货币）) — per-character tags `输出` (DPS), `辅助` (Support), and `治疗` (Healer). The current indexed snapshot is dated 2026-11-13.
