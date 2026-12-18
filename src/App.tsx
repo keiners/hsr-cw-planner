@@ -281,6 +281,7 @@ function App() {
               ids={offField}
               limit={OFF_FIELD_LIMIT}
               characterById={characterById}
+              bonds={gameData.bonds}
               onRemove={removeCharacter}
               onDrop={handleDrop}
               onMove={moveCharacter}
