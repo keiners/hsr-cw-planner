@@ -18,12 +18,12 @@ A personal, client-side lineup planner for Honkai: Star Rail Currency Wars. The 
 
 ## Future-proofing: Emblems
 Emblems are items that grant an additional Bond to a character. They are not part of v1 UI or gameplay.
-- Character data supports optional `emblemBonds?: string[]`.
-- Lineup slot model supports optional `emblemBonds?: string[]`.
-- When Emblems are implemented, calculate effective Bonds as the union of the character's native Bonds and the Bonds granted by equipped Emblems.
+- The domain types reserve an `Emblem` entity with an ID, name, and granted `bondId`.
+- A lineup slot reserves `emblemIds?: string[]` for equipped Emblems.
+- When Emblems are implemented, calculate effective Bonds as the union of the character's native Bonds and the Bond IDs granted by equipped Emblems.
 - Keep Bond calculation centralized. Do not hard-code Bond membership checks throughout UI components.
 - Emblem-granted Bonds must count toward Bond filters and activation thresholds once implemented.
-- An Emblem can grant a Bond that the character does not natively possess. Avoid mutating the shared character dataset when a user equips an Emblem.
+- An Emblem can grant a Bond that the character does not natively possess. Do not mutate the shared character dataset when a user equips an Emblem.
 
 ## Tech stack
 - React 18 + TypeScript (strict mode) + Vite.
