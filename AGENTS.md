@@ -85,3 +85,12 @@ npm run preview
 - Emblem UI and Emblem data are deferred. The type model reserves the extension points.
 - Browser storage persistence is not yet implemented.
 - Character portraits are placeholders by design.
+
+
+## Character positioning metadata
+- Characters can have `positioning: "onField" | "offField" | "both" | "unknown"`.
+- This value describes where the character must be placed to retain Currency Wars Character Empowerment.
+- The UI uses two stacked squares: top filled = on-field, bottom filled = off-field, both filled = either lane.
+- Never infer this value from normal HSR roles or general team-building advice. It is Currency Wars-specific.
+- Use `unknown` until a current Currency Wars character record or reliable source verifies the role.
+- Keep the indicator visible on roster cards and selected lineup cards.
