@@ -236,10 +236,12 @@ function App() {
                 draggable
                 onDragStart={(event) => event.dataTransfer.setData("text/plain", character.id)}
               >
-                <span className="character-placeholder">{initials(character.name)}</span>
+                <span className="character-info-trigger" tabIndex={0}>
+                  <span className="character-placeholder">{initials(character.name)}</span>
+                  <span className="character-name">{character.name}</span>
+                  <CharacterBondTooltip character={character} bonds={gameData.bonds} />
+                </span>
                 <PositionIndicator position={character.positioning} />
-                <CharacterBondTooltip character={character} bonds={gameData.bonds} />
-                <span className="character-name">{character.name}</span>
                 <span className="character-cost"><span>✦</span> {costLabel(character)}</span>
                 <span className="add-mark">+</span>
               </button>
@@ -328,36 +330,14 @@ function CharacterBondTooltip({ character, bonds }: { character: Character; bond
     .filter((bond): bond is Bond => Boolean(bond));
 
   return (
-    <div className="character-details" aria-hidden="true">
-      <div className="character-details-heading">BONDS <span>{characterBonds.length}</span></div>
-      {characterBonds.map((bond) => (
-        <section className="character-bond-detail" key={bond.id}>
-          <div className="character-bond-title">
-            <strong>{bond.name}</strong>
-            <span className={`bond-type-label ${bond.type}`}>{bond.type}</span>
-          </div>
-          <p>{bond.effect}</p>
-          {bond.thresholds.length > 0 && (
-            <div className="character-bond-thresholds">
-              {bond.thresholds.map((threshold) => (
-                <div key={threshold.count}>
-                  <strong>{threshold.count}</strong>
-                  {threshold.effect && <span>{threshold.effect}</span>}
-                </div>
-              ))}
-            </div>
-          )}
-        </section>
-      ))}
+    <span className="character-details" aria-hidden="true">
+      {characterBonds.map((bond) => <span className="character-bond-name" key={bond.id}>{bond.name}</span>)}
       {character.roles && character.roles.length > 0 && (
-        <section className="character-role-details">
-          <div className="character-details-heading">ROLES</div>
-          <div className="character-role-list">
-            {character.roles.map((role) => <span key={role}>{role}</span>)}
-          </div>
-        </section>
+        <span className="character-role-list">
+          {character.roles.map((role) => <span key={role}>{role}</span>)}
+        </span>
       )}
-    </div>
+    </span>
   );
 }
 
@@ -398,10 +378,12 @@ function LineupLaneView({
           if (!character) return null;
           return (
             <div key={id} className="lineup-character" draggable onDragStart={(event) => event.dataTransfer.setData("text/plain", id)}>
-              <span className="lineup-avatar">{initials(character.name)}</span>
+              <span className="lineup-info-trigger" tabIndex={0}>
+                <span className="lineup-avatar">{initials(character.name)}</span>
+                <span className="lineup-character-name">{character.name}</span>
+                <CharacterBondTooltip character={character} bonds={bonds} />
+              </span>
               <PositionIndicator position={character.positioning} />
-              <CharacterBondTooltip character={character} bonds={bonds} />
-              <span className="lineup-character-name">{character.name}</span>
               <span className="lineup-character-cost">✦ {costLabel(character)}</span>
               <button className="remove-character" onClick={() => onRemove(id)} aria-label={`Remove ${character.name}`}>×</button>
               <button className="move-character" onClick={() => onMove(id, lane === "onField" ? "offField" : "onField")} aria-label={`Move ${character.name}`}>⇄</button>
@@ -423,21 +405,34 @@ function BondStatus({ bond, count, activeCount, nextCount }: { bond: Bond; count
   return (
     <article className={activeCount ? "bond-status active" : "bond-status"}>
       <div className="bond-status-main">
-        <span className={`bond-emblem ${bond.type}`}>{bond.type === "faction" ? "F" : "S"}</span>
-        <div className="bond-status-copy">
-          <strong>{bond.name}</strong>
-          <span>{bond.type} bond</span>
+        <div className="bond-info-trigger" tabIndex={0}>
+          <span className={`bond-emblem ${bond.type}`}>{bond.type === "faction" ? "F" : bond.type === "school" ? "S" : "I"}</span>
+          <div className="bond-status-copy">
+            <strong>{bond.name}</strong>
+            <span>{bond.type} bond</span>
+          </div>
+          <div className="bond-description-tooltip">
+            <strong>{bond.name}</strong>
+            <p>{bond.effect}</p>
+            {bond.thresholds.some((threshold) => threshold.effect) && (
+              <div className="bond-tooltip-effects">
+                {bond.thresholds.filter((threshold) => threshold.effect).map((threshold) => (
+                  <p key={threshold.count}><b>{threshold.count}:</b> {threshold.effect}</p>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
         <div className="bond-status-count">{count}<small> / {bond.members.length}</small></div>
       </div>
       <div className="bond-progress-track"><span style={{ width: `${progress}%` }} /></div>
-      <div className="bond-threshold-row">
-        <span>{activeCount ? `Active at ${activeCount}` : "Not activated"}</span>
-        {nextCount ? <span>Next: {nextCount}</span> : <span className="maxed-label">Maximum reached</span>}
+      <div className="bond-breakpoints" aria-label={`Bond breakpoints: ${bond.thresholds.map((threshold) => threshold.count).join(", ")}`}>
+        {bond.thresholds.map((threshold) => (
+          <span key={threshold.count} className={count >= threshold.count ? "bond-breakpoint reached" : "bond-breakpoint"}>
+            {threshold.count}
+          </span>
+        ))}
       </div>
-      {activeCount && bond.thresholds.find((threshold) => threshold.count === activeCount)?.effect && (
-        <p className="bond-effect">{bond.thresholds.find((threshold) => threshold.count === activeCount)?.effect}</p>
-      )}
     </article>
   );
 }
