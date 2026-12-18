@@ -6,7 +6,7 @@ A personal, client-side lineup planner for Honkai: Star Rail Currency Wars. The 
 ## Product scope (v1)
 - One lineup only. Do not add starting, mid-game, or final stages.
 - Character roster is part of the lineup builder, not a separate character-browser product.
-- Multi-select Bond filters are a core feature.
+- Multi-select Bond filters are a core feature. Filters include faction, school, and independent Bonds that have an explicit character roster.
 - Bond filter matching supports ANY (default) and ALL.
 - Recruitment-cost filters and name search are included.
 - Lineup has 4 on-field positions and 9 off-field positions.
@@ -40,7 +40,7 @@ Emblems are items that grant an additional Bond to a character. They are not par
 - `index.html`: Vite entry HTML.
 
 ## Game data
-The current dataset describes Currency Wars version 4.7, season "Voyage Into the Canvas".
+The current dataset describes Currency Wars version 4.7, season "Voyage Into the Canvas". See `docs/DATA_SOURCES.md` for the source snapshot and verification caveats.
 The data is intentionally compressed to reduce repository size. To decode it locally:
 ```bash
 node -e "const fs=require('fs'),zlib=require('zlib');const s=fs.readFileSync('public/data/currency-wars.json.gz.b64','utf8').trim();fs.writeFileSync('/tmp/currency-wars.json',zlib.gunzipSync(Buffer.from(s,'base64')))"
