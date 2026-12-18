@@ -22,9 +22,9 @@ npm run dev
 
 Validate the game data:
 
-\`\`\`bash
+```bash
 npm run validate:data
-\`\`\`
+```
 
 Create a production build (includes data validation):
 
