@@ -7,8 +7,6 @@ export interface Character {
   cost: CharacterCost;
   bonds: string[];
   costNote?: string;
-  /** Reserved for future Emblem-granted bonds. */
-  emblemBonds?: string[];
 }
 
 export interface BondThreshold {
@@ -34,9 +32,15 @@ export interface GameData {
 
 export type LineupLane = "onField" | "offField";
 
+export interface Emblem {
+  id: string;
+  name: string;
+  bondId: string;
+}
+
 export interface LineupSlot {
   characterId: string;
   lane: LineupLane;
-  /** Reserved for future equipped Emblems. */
-  emblemBonds?: string[];
+  /** IDs of Emblems equipped to this character; reserved for a future feature. */
+  emblemIds?: string[];
 }
