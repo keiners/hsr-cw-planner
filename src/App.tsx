@@ -231,13 +231,14 @@ function App() {
               <button
                 key={character.id}
                 className="character-card"
-                title={`Add ${character.name} to lineup`}
+                aria-label={`Add ${character.name} to lineup. Hover or focus for Bond details.`}
                 onClick={() => addCharacter(character.id)}
                 draggable
                 onDragStart={(event) => event.dataTransfer.setData("text/plain", character.id)}
               >
                 <span className="character-placeholder">{initials(character.name)}</span>
                 <PositionIndicator position={character.positioning} />
+                <CharacterBondTooltip character={character} bonds={gameData.bonds} />
                 <span className="character-name">{character.name}</span>
                 <span className="character-cost"><span>✦</span> {costLabel(character)}</span>
                 <span className="add-mark">+</span>
@@ -268,6 +269,7 @@ function App() {
               ids={onField}
               limit={ON_FIELD_LIMIT}
               characterById={characterById}
+              bonds={gameData.bonds}
               onRemove={removeCharacter}
               onDrop={handleDrop}
               onMove={moveCharacter}
@@ -319,6 +321,45 @@ function PositionIndicator({ position }: { position?: Character["positioning"] }
   return <span className={"position-indicator " + (position ?? "unknown")} title={label} aria-label={label}><i className="position-top" /><i className="position-bottom" /></span>;
 }
 
+function CharacterBondTooltip({ character, bonds }: { character: Character; bonds: Bond[] }) {
+  const characterBonds = character.bonds
+    .map((bondId) => bonds.find((bond) => bond.id === bondId))
+    .filter((bond): bond is Bond => Boolean(bond));
+
+  return (
+    <div className="character-details" aria-hidden="true">
+      <div className="character-details-heading">BONDS <span>{characterBonds.length}</span></div>
+      {characterBonds.map((bond) => (
+        <section className="character-bond-detail" key={bond.id}>
+          <div className="character-bond-title">
+            <strong>{bond.name}</strong>
+            <span className={`bond-type-label ${bond.type}`}>{bond.type}</span>
+          </div>
+          <p>{bond.effect}</p>
+          {bond.thresholds.length > 0 && (
+            <div className="character-bond-thresholds">
+              {bond.thresholds.map((threshold) => (
+                <div key={threshold.count}>
+                  <strong>{threshold.count}</strong>
+                  {threshold.effect && <span>{threshold.effect}</span>}
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      ))}
+      {character.roles && character.roles.length > 0 && (
+        <section className="character-role-details">
+          <div className="character-details-heading">ROLES</div>
+          <div className="character-role-list">
+            {character.roles.map((role) => <span key={role}>{role}</span>)}
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}
+
 function BondFilter({ bond, selected, onToggle }: { bond: Bond; selected: boolean; onToggle: (id: string) => void }) {
   return (
     <button className={selected ? "bond-chip selected" : "bond-chip"} onClick={() => onToggle(bond.id)} aria-pressed={selected}>
@@ -328,7 +369,7 @@ function BondFilter({ bond, selected, onToggle }: { bond: Bond; selected: boolea
 }
 
 function LineupLaneView({
-  title, subtitle, lane, ids, limit, characterById, onRemove, onDrop, onMove,
+  title, subtitle, lane, ids, limit, characterById, bonds, onRemove, onDrop, onMove,
 }: {
   title: string;
   subtitle: string;
@@ -336,6 +377,7 @@ function LineupLaneView({
   ids: string[];
   limit: number;
   characterById: Map<string, Character>;
+  bonds: Bond[];
   onRemove: (id: string) => void;
   onDrop: (event: DragEvent<HTMLElement>, lane: LineupLane) => void;
   onMove: (id: string, lane: LineupLane) => void;
@@ -357,6 +399,7 @@ function LineupLaneView({
             <div key={id} className="lineup-character" draggable onDragStart={(event) => event.dataTransfer.setData("text/plain", id)}>
               <span className="lineup-avatar">{initials(character.name)}</span>
               <PositionIndicator position={character.positioning} />
+              <CharacterBondTooltip character={character} bonds={bonds} />
               <span className="lineup-character-name">{character.name}</span>
               <span className="lineup-character-cost">✦ {costLabel(character)}</span>
               <button className="remove-character" onClick={() => onRemove(id)} aria-label={`Remove ${character.name}`}>×</button>
