@@ -84,7 +84,8 @@
       ],
       "positioning": "onField",
       "roles": [
-        "DPS"
+        "DPS",
+        "Shield"
       ]
     },
     {
@@ -233,7 +234,14 @@
       ],
       "positioning": "onField",
       "roles": [
-        "DPS"
+        "DPS",
+        "Shield"
+      ],
+      "selectableBonds": [
+        "summon",
+        "combo",
+        "heal",
+        "counter"
       ]
     },
     {
@@ -243,7 +251,11 @@
       "bonds": [
         "twin-dragons-call"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Shield"
+      ],
+      "summonedBy": "dan-heng-imbibitor-lunae"
     },
     {
       "id": "evanescia",
