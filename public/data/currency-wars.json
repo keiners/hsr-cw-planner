@@ -82,7 +82,7 @@
         "follow-up-atk",
         "defender"
       ],
-      "positioning": "onField",
+      "positioning": "both",
       "roles": [
         "DPS",
         "Shield"
@@ -96,7 +96,7 @@
         "astropolis-merchant-guild",
         "elation"
       ],
-      "positioning": "both",
+      "positioning": "onField",
       "roles": [
         "DPS"
       ]
@@ -137,7 +137,7 @@
         "high-cloud-quintet",
         "counter"
       ],
-      "positioning": "offField",
+      "positioning": "both",
       "roles": [
         "DPS"
       ]
@@ -404,7 +404,7 @@
         "summon",
         "heal"
       ],
-      "positioning": "onField",
+      "positioning": "both",
       "roles": [
         "DPS",
         "Healer"
@@ -418,7 +418,7 @@
         "beast-garden",
         "dot"
       ],
-      "positioning": "onField",
+      "positioning": "both",
       "roles": [
         "DPS"
       ]
@@ -460,7 +460,7 @@
         "high-cloud-quintet",
         "summon"
       ],
-      "positioning": "onField",
+      "positioning": "both",
       "roles": [
         "DPS"
       ]
@@ -473,7 +473,7 @@
         "high-cloud-quintet",
         "combo"
       ],
-      "positioning": "offField",
+      "positioning": "both",
       "roles": [
         "DPS"
       ]
@@ -486,7 +486,7 @@
         "stellaron-hunters",
         "dot"
       ],
-      "positioning": "both",
+      "positioning": "onField",
       "roles": [
         "DPS",
         "Support"
@@ -501,7 +501,7 @@
         "aoe-atk",
         "heal"
       ],
-      "positioning": "onField",
+      "positioning": "both",
       "roles": [
         "Healer",
         "Support"
@@ -515,7 +515,7 @@
         "galactic-voyager",
         "heal"
       ],
-      "positioning": "offField",
+      "positioning": "both",
       "roles": [
         "Healer",
         "Support"
@@ -574,7 +574,7 @@
         "dot",
         "heal"
       ],
-      "positioning": "both",
+      "positioning": "offField",
       "roles": [
         "DPS",
         "Healer"
@@ -603,7 +603,7 @@
         "the-grand-restaurant",
         "flame-reaver"
       ],
-      "positioning": "onField",
+      "positioning": "both",
       "roles": [
         "DPS",
         "Support"
@@ -617,7 +617,7 @@
         "girls-band",
         "break"
       ],
-      "positioning": "onField",
+      "positioning": "offField",
       "roles": [
         "DPS"
       ]
@@ -630,7 +630,7 @@
         "girls-band",
         "follow-up-atk"
       ],
-      "positioning": "offField",
+      "positioning": "onField",
       "roles": [
         "DPS",
         "Support"
@@ -836,7 +836,7 @@
         "xianzhou-fleet",
         "counter"
       ],
-      "positioning": "offField",
+      "positioning": "both",
       "roles": [
         "DPS",
         "Support"
