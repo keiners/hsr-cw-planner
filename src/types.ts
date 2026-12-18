@@ -1,7 +1,7 @@
 export type BondType = "faction" | "school" | "independent";
 export type CharacterCost = number | number[];
 export type CharacterPosition = "onField" | "offField" | "both" | "unknown";
-export type CharacterRole = "DPS" | "Support" | "Heal";
+export type CharacterRole = "DPS" | "Support" | "Healer";
 
 export interface Character {
   id: string;
