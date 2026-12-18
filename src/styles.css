@@ -96,8 +96,8 @@ button { color: inherit; }
 .lineup-character-name { width: 100%; overflow: hidden; color: #e0dbea; font-size: 11px; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
 .lineup-character-cost { color: #b4a6d5; font-size: 8px; }
 .remove-character, .move-character { position: absolute; top: 3px; display: grid; place-items: center; width: 17px; height: 17px; border: 0; border-radius: 50%; color: #d2c9e6; background: rgba(9,8,16,.55); cursor: pointer; font-size: 13px; opacity: .25; }
-.remove-character { right: 3px; }
-.move-character { left: 3px; font-size: 10px; }
+.remove-character { right: 27px; z-index: 3; }
+.move-character { left: 3px; font-size: 10px; z-index: 3; }
 .lineup-character:hover .remove-character, .lineup-character:hover .move-character { opacity: 1; }
 .drop-slot { display: flex; min-height: 87px; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border: 1px dashed rgba(169,157,207,.16); border-radius: 6px; color: #68647d; }
 .drop-slot span { font-size: 19px; }
