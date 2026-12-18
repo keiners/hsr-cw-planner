@@ -138,6 +138,12 @@ function App() {
     }
   };
 
+  const handleRosterDrop = (event: DragEvent<HTMLElement>) => {
+    event.preventDefault();
+    const id = event.dataTransfer.getData("text/plain");
+    if (id && selectedIds.has(id)) removeCharacter(id);
+  };
+
   const reset = () => {
     setOnField([]);
     setOffField([]);
@@ -173,7 +179,11 @@ function App() {
       </header>
 
       <div className="workspace">
-        <section className="panel roster-panel">
+        <section
+          className="panel roster-panel"
+          onDragOver={(event) => event.preventDefault()}
+          onDrop={handleRosterDrop}
+        >
           <div className="panel-heading">
             <div>
               <span className="section-kicker">ROSTER</span>
@@ -248,7 +258,7 @@ function App() {
             ))}
             {visibleCharacters.length === 0 && <div className="empty-results">No characters match these filters.</div>}
           </div>
-          <p className="roster-hint">Select a character to add it. You can also drag a character into a specific lineup section.</p>
+          <p className="roster-hint">Select a character to add it. Drag a lineup character here to remove it, or drag roster characters into a specific lineup section.</p>
         </section>
 
         <section className="right-column">
