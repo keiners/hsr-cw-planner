@@ -88,7 +88,10 @@ npm run preview
 - This value describes where the character must be placed to retain Currency Wars Character Empowerment.
 - The UI uses two stacked squares: top filled = on-field, bottom filled = off-field, both filled = either lane.
 - Never infer this value from normal HSR roles or general team-building advice. It is Currency Wars-specific.
-- Use `unknown` until a current Currency Wars character record or reliable source verifies the role.
+- Positioning is mode-specific. For the version 4.7 "Voyage Into the Canvas" dataset, use the `入画奇航` (In-Paint Journey) section on each character's Currency Wars wiki page.
+- Do not copy the `零和博弈` (Zero-Sum Game) position. The same character can have different positions between modes.
+- Map `前台` to `onField`, `后台` to `offField`, and `前后台` to `both`.
+- Use `unknown` until a current In-Paint Journey character record or reliable source verifies the position.
 - Keep the indicator visible on roster cards and selected lineup cards.
 
 
