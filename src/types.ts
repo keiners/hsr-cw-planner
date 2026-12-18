@@ -1,6 +1,7 @@
 export type BondType = "faction" | "school" | "independent";
 export type CharacterCost = number | number[];
 export type CharacterPosition = "onField" | "offField" | "both" | "unknown";
+export type CharacterRole = "DPS" | "Support" | "Heal";
 
 export interface Character {
   id: string;
@@ -9,6 +10,8 @@ export interface Character {
   bonds: string[];
   costNote?: string;
   positioning?: CharacterPosition;
+  /** Optional combat roles; a character can have one or two. */
+  roles?: CharacterRole[];
 }
 
 export interface BondThreshold {
