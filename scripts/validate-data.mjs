@@ -1,9 +1,7 @@
 import { readFileSync } from "node:fs";
-import { gunzipSync } from "node:zlib";
 import assert from "node:assert/strict";
 
-const encoded = readFileSync("public/data/currency-wars.json.gz.b64", "utf8").trim();
-const data = JSON.parse(gunzipSync(Buffer.from(encoded, "base64")).toString("utf8"));
+const data = JSON.parse(readFileSync("public/data/currency-wars.json", "utf8"));
 
 assert.equal(data.characters.length, 60, "Expected 60 named characters");
 assert.equal(data.bonds.length, 34, "Expected 34 Bonds");
@@ -14,7 +12,10 @@ assert.equal(characterIds.size, data.characters.length, "Character IDs must be u
 assert.equal(bondIds.size, data.bonds.length, "Bond IDs must be unique");
 
 for (const character of data.characters) {
-  for (const bondId of character.bonds) {
+  assert.ok(
+    character.positioning === undefined || ["onField", "offField", "both", "unknown"].includes(character.positioning),
+    `Invalid positioning on ${character.name}`,
+  );  for (const bondId of character.bonds) {
     assert.ok(bondIds.has(bondId), `Unknown Bond ${bondId} on ${character.name}`);
   }
 }
