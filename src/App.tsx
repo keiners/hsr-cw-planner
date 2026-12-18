@@ -237,6 +237,7 @@ function App() {
                 onDragStart={(event) => event.dataTransfer.setData("text/plain", character.id)}
               >
                 <span className="character-placeholder">{initials(character.name)}</span>
+                <PositionIndicator position={character.positioning} />
                 <span className="character-name">{character.name}</span>
                 <span className="character-cost"><span>✦</span> {costLabel(character)}</span>
                 <span className="add-mark">+</span>
@@ -313,6 +314,11 @@ function App() {
   );
 }
 
+function PositionIndicator({ position }: { position?: Character["positioning"] }) {
+  const label = position === "onField" ? "On-field preferred" : position === "offField" ? "Off-field preferred" : position === "both" ? "On-field and off-field" : "Position not verified";
+  return <span className={"position-indicator " + (position ?? "unknown")} title={label} aria-label={label}><i className="position-top" /><i className="position-bottom" /></span>;
+}
+
 function BondFilter({ bond, selected, onToggle }: { bond: Bond; selected: boolean; onToggle: (id: string) => void }) {
   return (
     <button className={selected ? "bond-chip selected" : "bond-chip"} onClick={() => onToggle(bond.id)} aria-pressed={selected}>
@@ -350,6 +356,7 @@ function LineupLaneView({
           return (
             <div key={id} className="lineup-character" draggable onDragStart={(event) => event.dataTransfer.setData("text/plain", id)}>
               <span className="lineup-avatar">{initials(character.name)}</span>
+              <PositionIndicator position={character.positioning} />
               <span className="lineup-character-name">{character.name}</span>
               <span className="lineup-character-cost">✦ {costLabel(character)}</span>
               <button className="remove-character" onClick={() => onRemove(id)} aria-label={`Remove ${character.name}`}>×</button>
