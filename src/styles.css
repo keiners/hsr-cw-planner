@@ -166,6 +166,8 @@ button { color: inherit; }
 
 /* Compact character Bond list. Only the portrait/name trigger opens it. */
 .character-card, .lineup-character { z-index: 1; }
+.character-card:hover, .character-card:focus-within,
+.lineup-character:hover, .lineup-character:focus-within { z-index: 100; }
 .character-info-trigger, .lineup-info-trigger {
   position: relative;
   display: flex;
