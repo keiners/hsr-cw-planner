@@ -33,19 +33,15 @@ Emblems are items that grant an additional Bond to a character. They are not par
 
 ## Repository structure
 - `src/App.tsx`: Main planner UI and local lineup/filter state.
-- `src/data.ts`: Loads and decompresses the static game dataset.
+- `src/data.ts`: Loads the static JSON game dataset.
 - `src/types.ts`: Shared domain types. Extend these for new game concepts.
 - `src/styles.css`: Application styling and responsive layout.
-- `public/data/currency-wars.json.gz.b64`: Gzip-compressed, Base64-encoded game data.
+- `public/data/currency-wars.json`: Editable game dataset.
 - `index.html`: Vite entry HTML.
 
 ## Game data
 The current dataset describes Currency Wars version 4.7, season "Voyage Into the Canvas". See `docs/DATA_SOURCES.md` for the source snapshot and verification caveats.
-The data is intentionally compressed to reduce repository size. To decode it locally:
-```bash
-node -e "const fs=require('fs'),zlib=require('zlib');const s=fs.readFileSync('public/data/currency-wars.json.gz.b64','utf8').trim();fs.writeFileSync('/tmp/currency-wars.json',zlib.gunzipSync(Buffer.from(s,'base64')))"
-```
-The decoded object has `version`, `season`, `characters[]`, and `bonds[]`.
+The editable dataset is `public/data/currency-wars.json`. It contains `version`, `season`, `characters[]`, and `bonds[]`.
 - Character IDs and Bond IDs are stable lowercase slugs.
 - Character `bonds[]` stores Bond IDs.
 - Bond `members[]` stores character IDs.
@@ -94,3 +90,12 @@ npm run preview
 - Never infer this value from normal HSR roles or general team-building advice. It is Currency Wars-specific.
 - Use `unknown` until a current Currency Wars character record or reliable source verifies the role.
 - Keep the indicator visible on roster cards and selected lineup cards.
+
+
+## Character hover details and role metadata
+- Hovering or keyboard-focusing a character in the roster or lineup reveals all native Bonds assigned to that character.
+- Each Bond detail shows its type, description, and listed threshold effects.
+- Keep the detail panel data-driven. Do not duplicate Bond descriptions in character records.
+- The optional `Character.roles` field reserves future classification values: `DPS`, `Support`, and `Heal`.
+- A character can have one or two roles. Do not populate role data until classifications are verified.
+- The hover detail layout has a separate Roles section that appears only when role data exists.
