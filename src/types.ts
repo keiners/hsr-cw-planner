@@ -1,7 +1,7 @@
 export type BondType = "faction" | "school" | "independent";
 export type CharacterCost = number | number[];
 export type CharacterPosition = "onField" | "offField" | "both" | "unknown";
-export type CharacterRole = "DPS" | "Support" | "Heal";
+export type CharacterRole = "DPS" | "Support" | "Healer" | "Shield";
 
 export interface Character {
   id: string;
@@ -12,6 +12,10 @@ export interface Character {
   positioning?: CharacterPosition;
   /** Optional combat roles; a character can have one or two. */
   roles?: CharacterRole[];
+  /** Optional Bonds the player can assign to this character instead of native Bonds. */
+  selectableBonds?: string[];
+  /** Set when this character is automatically added by another selectable character. */
+  summonedBy?: string;
 }
 
 export interface BondThreshold {

@@ -15,8 +15,15 @@ for (const character of data.characters) {
   assert.ok(
     character.positioning === undefined || ["onField", "offField", "both", "unknown"].includes(character.positioning),
     `Invalid positioning on ${character.name}`,
-  );  for (const bondId of character.bonds) {
+  );
+  assert.ok(character.roles === undefined || (character.roles.length >= 1 && character.roles.length <= 2), `Invalid role count on ${character.name}`);
+  assert.ok(character.roles === undefined || character.roles.every((role) => ["DPS", "Support", "Healer", "Shield"].includes(role)), `Invalid role on ${character.name}`);
+  for (const bondId of [...character.bonds, ...(character.selectableBonds ?? [])]) {
     assert.ok(bondIds.has(bondId), `Unknown Bond ${bondId} on ${character.name}`);
+  }
+  if (character.summonedBy) {
+    assert.ok(characterIds.has(character.summonedBy), `Unknown summoner ${character.summonedBy} on ${character.name}`);
+    assert.notEqual(character.summonedBy, character.id, `Character cannot summon itself: ${character.name}`);
   }
 }
 

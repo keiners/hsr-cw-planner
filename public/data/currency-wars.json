@@ -10,7 +10,10 @@
         "intertwined-dreamscapes",
         "aoe-atk"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "aeon-star-aha",
@@ -25,7 +28,10 @@
         "master-of-phantasia"
       ],
       "costNote": "Starts at 4/5 coins depending on state; can ascend to 7-cost through Master of Phantasia.",
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "aglaea",
@@ -35,7 +41,10 @@
         "beast-garden",
         "combo"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "anaxa",
@@ -45,7 +54,10 @@
         "beast-garden",
         "combo"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "ashveil",
@@ -56,7 +68,10 @@
         "follow-up-atk",
         "galaxy-ranger"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "aventurine",
@@ -67,7 +82,11 @@
         "follow-up-atk",
         "defender"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Shield"
+      ]
     },
     {
       "id": "aventurine-waveflair",
@@ -77,7 +96,10 @@
         "astropolis-merchant-guild",
         "elation"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "bailu",
@@ -88,7 +110,10 @@
         "combo",
         "heal"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Healer"
+      ]
     },
     {
       "id": "black-swan",
@@ -98,7 +123,11 @@
         "intertwined-dreamscapes",
         "dot"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "blade",
@@ -108,7 +137,10 @@
         "high-cloud-quintet",
         "counter"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "boothill",
@@ -118,7 +150,10 @@
         "galactic-voyager",
         "break"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "castorice",
@@ -128,7 +163,10 @@
         "the-grand-restaurant",
         "summon"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "cerydra",
@@ -138,7 +176,10 @@
         "little-giant",
         "combo"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "cipher",
@@ -148,7 +189,10 @@
         "beast-garden",
         "aoe-atk"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "clara",
@@ -159,7 +203,11 @@
         "counter",
         "ingenious-artificer"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "cyrene",
@@ -169,7 +217,11 @@
         "the-grand-restaurant",
         "summon"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "dan-heng-imbibitor-lunae",
@@ -180,7 +232,17 @@
         "high-cloud-quintet",
         "twin-dragons-call"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Shield"
+      ],
+      "selectableBonds": [
+        "summon",
+        "combo",
+        "heal",
+        "counter"
+      ]
     },
     {
       "id": "dan-heng-permansor-terrae",
@@ -189,7 +251,11 @@
       "bonds": [
         "twin-dragons-call"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Shield"
+      ],
+      "summonedBy": "dan-heng-imbibitor-lunae"
     },
     {
       "id": "evanescia",
@@ -199,7 +265,10 @@
         "phantasmoon-games",
         "energy"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "evernight",
@@ -210,7 +279,11 @@
         "intertwined-dreamscapes",
         "summon"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "feixiao",
@@ -220,7 +293,10 @@
         "xianzhou-fleet",
         "follow-up-atk"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "firefly",
@@ -230,7 +306,10 @@
         "stellaron-hunters",
         "break"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "fu-xuan",
@@ -241,7 +320,11 @@
         "counter",
         "defender"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Healer",
+        "Support"
+      ]
     },
     {
       "id": "fugue",
@@ -251,7 +334,11 @@
         "galactic-voyager",
         "break"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "guinaifen",
@@ -261,7 +348,11 @@
         "xianzhou-fleet",
         "dot"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "hanya",
@@ -271,7 +362,10 @@
         "xianzhou-fleet",
         "combo"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "himeko-nova",
@@ -281,7 +375,10 @@
         "trailblaze-silver-rail",
         "energy"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "huohuo",
@@ -292,7 +389,11 @@
         "energy",
         "heal"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "Healer",
+        "Support"
+      ]
     },
     {
       "id": "hyacine",
@@ -303,7 +404,11 @@
         "summon",
         "heal"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Healer"
+      ]
     },
     {
       "id": "hysilens",
@@ -313,7 +418,10 @@
         "beast-garden",
         "dot"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "jade",
@@ -324,7 +432,11 @@
         "aoe-atk",
         "black-market-manager"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "jiaoqiu",
@@ -334,7 +446,11 @@
         "xianzhou-fleet",
         "dot"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "jing-yuan",
@@ -344,7 +460,10 @@
         "high-cloud-quintet",
         "summon"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "jingliu",
@@ -354,7 +473,10 @@
         "high-cloud-quintet",
         "combo"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "kafka",
@@ -364,7 +486,11 @@
         "stellaron-hunters",
         "dot"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "lingsha",
@@ -375,7 +501,11 @@
         "aoe-atk",
         "heal"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "Healer",
+        "Support"
+      ]
     },
     {
       "id": "luocha",
@@ -385,7 +515,11 @@
         "galactic-voyager",
         "heal"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Healer",
+        "Support"
+      ]
     },
     {
       "id": "march-7th-the-hunt",
@@ -395,7 +529,11 @@
         "trailblaze-silver-rail",
         "follow-up-atk"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "mortenax-blade",
@@ -406,7 +544,11 @@
         "stellaron-hunters",
         "aoe-atk"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "mydei",
@@ -417,7 +559,11 @@
         "the-grand-restaurant",
         "counter"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "natasha",
@@ -428,7 +574,11 @@
         "dot",
         "heal"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Healer"
+      ]
     },
     {
       "id": "pearl",
@@ -439,7 +589,11 @@
         "astropolis-merchant-guild",
         "defender"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Healer",
+        "Support"
+      ]
     },
     {
       "id": "phainon",
@@ -449,7 +603,11 @@
         "the-grand-restaurant",
         "flame-reaver"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "rappa",
@@ -459,7 +617,10 @@
         "girls-band",
         "break"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "robin",
@@ -469,7 +630,11 @@
         "girls-band",
         "follow-up-atk"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "robin-summeretto",
@@ -480,7 +645,10 @@
         "summon",
         "energy"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "serval",
@@ -490,7 +658,10 @@
         "girls-band",
         "dot"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "silver-wolf-lv-999",
@@ -501,7 +672,10 @@
         "stellaron-hunters",
         "elation"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "sparkle",
@@ -512,7 +686,10 @@
         "little-giant",
         "elation"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "sparxie",
@@ -523,7 +700,10 @@
         "girls-band",
         "elation"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "sunday",
@@ -534,7 +714,10 @@
         "trailblaze-silver-rail",
         "combo"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "the-dahlia",
@@ -544,7 +727,10 @@
         "intertwined-dreamscapes",
         "break"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "the-herta",
@@ -554,7 +740,10 @@
         "galactic-voyager",
         "aoe-atk"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS"
+      ]
     },
     {
       "id": "topaz-and-numby",
@@ -564,7 +753,11 @@
         "astropolis-merchant-guild",
         "follow-up-atk"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "trailblazer-elation",
@@ -575,7 +768,10 @@
         "stellaron-hunters",
         "energy"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "tribbie",
@@ -585,7 +781,11 @@
         "little-giant",
         "follow-up-atk"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "welt",
@@ -595,7 +795,11 @@
         "trailblaze-silver-rail",
         "aoe-atk"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "xueyi",
@@ -605,7 +809,11 @@
         "xianzhou-fleet",
         "break"
       ],
-      "positioning": "onField"
+      "positioning": "onField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     },
     {
       "id": "yao-guang",
@@ -615,7 +823,10 @@
         "astropolis-merchant-guild",
         "elation"
       ],
-      "positioning": "both"
+      "positioning": "both",
+      "roles": [
+        "Support"
+      ]
     },
     {
       "id": "yunli",
@@ -625,7 +836,11 @@
         "xianzhou-fleet",
         "counter"
       ],
-      "positioning": "offField"
+      "positioning": "offField",
+      "roles": [
+        "DPS",
+        "Support"
+      ]
     }
   ],
   "bonds": [

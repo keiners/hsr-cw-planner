@@ -30,3 +30,15 @@ The app loads `public/data/currency-wars.json` as plain JSON. Keep this file rea
 ## Positioning source
 - [Bilibili HSR Wiki â€” Currency Wars character list](https://wiki.biligame.com/sr/è§’è‰²ä¸€è§ˆï¼ˆè´§å¸ï¼‰) â€” character-by-character position assignments. The imported values map å‰å° to `onField`, åŽå° to `offField`, and å‰åŽå° to `both`.
 - Characters absent from that table remain without a positioning value. Do not infer missing assignments.
+
+## Character role source
+- [Bilibili HSR Wiki — Currency Wars character list](https://wiki.biligame.com/sr/角色一览（货币）) — per-character tags `输出` (DPS), `辅助` (Support), and `治疗` (Healer). The current indexed snapshot is dated 2026-11-13.
+- `护盾` (Shield) is a separate source category and is not represented in the current role model.
+- Character `roles[]` contains one or two of `DPS`, `Support`, and `Healer`. Characters with only the Shield category have no `roles` value.
+
+
+## Conditional Bonds and summoned characters
+- `selectableBonds[]` lists Bond options that a player can assign to a character. These are not native Bonds and must not count as simultaneously active memberships.
+- `summonedBy` links an automatically generated character to its selectable character. Characters with this field are not independent roster selections and do not consume a lineup slot.
+- Dan Heng • Imbibitor Lunae can select Summon, Combo, Heal, or Counter. Dan Heng • Permansor Terrae is summoned by him and retains the Twin Dragons' Call membership.
+- Character roles include `Shield` alongside `DPS`, `Support`, and `Healer`. Aventurine and Imbibitor Lunae have both `DPS` and `Shield`.
