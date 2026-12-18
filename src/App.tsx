@@ -155,7 +155,7 @@ function App() {
   }
 
   const factionBonds = gameData.bonds.filter((bond) => bond.type === "faction" && bond.members.length > 0);
-  const schoolBonds = gameData.bonds.filter((bond) => bond.type === "school" && bond.members.length > 0);
+  const schoolBonds = gameData.bonds.filter((bond) => bond.type === "school" && bond.members.length > 0);\n  const independentBonds = gameData.bonds.filter((bond) => bond.type === "independent" && bond.members.length > 0);
 
   return (
     <main className="page-shell">
