@@ -163,55 +163,97 @@ button { color: inherit; }
 .lineup-character .position-indicator { top:5px; right:5px; transform:scale(.9); transform-origin:top right; }
 
 
-/* Character hover/focus details. The same panel supports future role metadata. */
+
+/* Compact character Bond list. Only the portrait/name trigger opens it. */
 .character-card, .lineup-character { z-index: 1; }
-.character-card:hover, .character-card:focus-visible,
-.lineup-character:hover, .lineup-character:focus-within { z-index: 20; }
+.character-info-trigger, .lineup-info-trigger {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  outline-offset: 3px;
+}
+.character-info-trigger { width: 100%; align-items: stretch; }
 .character-details {
   position: absolute;
   top: calc(100% + 7px);
   left: 50%;
-  z-index: 50;
+  z-index: 60;
   display: none;
-  width: min(290px, calc(100vw - 36px));
-  max-height: min(390px, 65vh);
+  min-width: 150px;
+  max-width: min(230px, calc(100vw - 36px));
+  padding: 8px 10px;
+  border: 1px solid rgba(190,172,239,.42);
+  border-radius: 7px;
+  background: #171525;
+  box-shadow: 0 12px 28px rgba(0,0,0,.5);
+  color: #e9e3f5;
+  text-align: left;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.character-info-trigger:hover .character-details,
+.character-info-trigger:focus .character-details,
+.lineup-info-trigger:hover .character-details,
+.lineup-info-trigger:focus .character-details { display: grid; gap: 6px; }
+.character-bond-name { color: #e9e2f5; font-size: 10px; line-height: 1.3; white-space: nowrap; }
+.character-role-list { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 5px; border-top: 1px solid var(--line); }
+.character-role-list span { border: 1px solid rgba(142,194,210,.35); border-radius: 4px; padding: 3px 6px; color: #a8d8e2; font-size: 9px; }
+.lineup-info-trigger .character-details { min-width: 145px; }
+
+/* Bond details open only from the emblem/name, not the whole activation card. */
+.bond-info-trigger {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  outline-offset: 3px;
+}
+.bond-description-tooltip {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 70;
+  display: none;
+  width: min(300px, calc(100vw - 44px));
+  max-height: min(330px, 60vh);
   overflow-y: auto;
-  padding: 12px;
+  padding: 11px 12px;
   border: 1px solid rgba(190,172,239,.42);
   border-radius: 8px;
   background: #171525;
   box-shadow: 0 14px 35px rgba(0,0,0,.55);
   color: #e9e3f5;
   text-align: left;
-  white-space: normal;
-  transform: translateX(-50%);
-  cursor: default;
 }
-.character-card:hover .character-details,
-.character-card:focus-visible .character-details,
-.lineup-character:hover .character-details,
-.lineup-character:focus-within .character-details { display: block; }
-.character-details-heading {
+.bond-info-trigger:hover .bond-description-tooltip,
+.bond-info-trigger:focus .bond-description-tooltip { display: block; }
+.bond-description-tooltip > strong { color: #f0eafa; font-size: 11px; }
+.bond-description-tooltip p { margin: 6px 0 0; color: #c4bdd2; font-size: 10px; line-height: 1.5; }
+.bond-tooltip-effects { margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--line); }
+.bond-tooltip-effects p { margin: 4px 0; }
+.bond-tooltip-effects b { color: #e2c28c; }
+
+/* All activation breakpoints remain visible, like the in-game Bond display. */
+.bond-breakpoints {
   display: flex;
-  justify-content: space-between;
-  margin-bottom: 8px;
-  color: #bba9ec;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .14em;
+  align-items: center;
+  gap: 4px;
+  margin-top: 9px;
+  padding: 5px 6px;
+  border-radius: 4px;
+  background: rgba(5,5,12,.42);
 }
-.character-details-heading span { color: #a59bbd; }
-.character-bond-detail + .character-bond-detail,
-.character-role-details { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
-.character-bond-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.character-bond-title strong { color: #f0eafa; font-size: 11px; }
-.bond-type-label { flex: 0 0 auto; color: #e3c38f; font-size: 9px; text-transform: capitalize; }
-.bond-type-label.school { color: #8bcbd8; }
-.bond-type-label.independent { color: #c4a5ed; }
-.character-bond-detail p { margin: 5px 0 0; color: #c4bdd2; font-size: 10px; line-height: 1.5; }
-.character-bond-thresholds { display: grid; gap: 4px; margin-top: 7px; }
-.character-bond-thresholds > div { display: grid; grid-template-columns: 20px 1fr; gap: 6px; color: #bcb4ce; font-size: 9px; line-height: 1.4; }
-.character-bond-thresholds > div > strong { color: #e2c28c; }
-.character-role-list { display: flex; flex-wrap: wrap; gap: 5px; }
-.character-role-list span { border: 1px solid rgba(142,194,210,.35); border-radius: 4px; padding: 3px 6px; color: #a8d8e2; font-size: 9px; }
-.lineup-character .character-details { left: 50%; }
+.bond-breakpoint {
+  flex: 1;
+  color: #8d879f;
+  font-size: 10px;
+  font-style: italic;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.bond-breakpoint.reached { color: #eee8ff; font-weight: 700; }
