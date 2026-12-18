@@ -1,1510 +1,1511 @@
 {
-    "version":  "4.7",
-    "season":  "Voyage Into the Canvas",
-    "characters":  [
-                       {
-                           "id":  "acheron",
-                           "name":  "Acheron",
-                           "cost":  4,
-                           "bonds":  [
-                                         "intertwined-dreamscapes",
-                                         "aoe-atk"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "aeon-star-aha",
-                           "name":  "Aeon ★ Aha",
-                           "cost":  [
-                                        4,
-                                        5,
-                                        7
-                                    ],
-                           "bonds":  [
-                                         "elation",
-                                         "master-of-phantasia"
-                                     ],
-                           "costNote":  "Starts at 4/5 coins depending on state; can ascend to 7-cost through Master of Phantasia."
-                       },
-                       {
-                           "id":  "aglaea",
-                           "name":  "Aglaea",
-                           "cost":  5,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "combo"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "anaxa",
-                           "name":  "Anaxa",
-                           "cost":  1,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "combo"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "ashveil",
-                           "name":  "Ashveil",
-                           "cost":  5,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "follow-up-atk",
-                                         "galaxy-ranger"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "aventurine",
-                           "name":  "Aventurine",
-                           "cost":  4,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "follow-up-atk",
-                                         "defender"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "aventurine-waveflair",
-                           "name":  "Aventurine • Waveflair",
-                           "cost":  4,
-                           "bonds":  [
-                                         "astropolis-merchant-guild",
-                                         "elation"
-                                     ]
-                       },
-                       {
-                           "id":  "bailu",
-                           "name":  "Bailu",
-                           "cost":  2,
-                           "bonds":  [
-                                         "high-cloud-quintet",
-                                         "combo",
-                                         "heal"
-                                     ]
-                       },
-                       {
-                           "id":  "black-swan",
-                           "name":  "Black Swan",
-                           "cost":  1,
-                           "bonds":  [
-                                         "intertwined-dreamscapes",
-                                         "dot"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "blade",
-                           "name":  "Blade",
-                           "cost":  4,
-                           "bonds":  [
-                                         "high-cloud-quintet",
-                                         "counter"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "boothill",
-                           "name":  "Boothill",
-                           "cost":  1,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "break"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "castorice",
-                           "name":  "Castorice",
-                           "cost":  3,
-                           "bonds":  [
-                                         "the-grand-restaurant",
-                                         "summon"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "cerydra",
-                           "name":  "Cerydra",
-                           "cost":  1,
-                           "bonds":  [
-                                         "little-giant",
-                                         "combo"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "cipher",
-                           "name":  "Cipher",
-                           "cost":  3,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "aoe-atk"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "clara",
-                           "name":  "Clara",
-                           "cost":  5,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "counter",
-                                         "ingenious-artificer"
-                                     ]
-                       },
-                       {
-                           "id":  "cyrene",
-                           "name":  "Cyrene",
-                           "cost":  4,
-                           "bonds":  [
-                                         "the-grand-restaurant",
-                                         "summon"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "dan-heng-imbibitor-lunae",
-                           "name":  "Dan Heng • Imbibitor Lunae",
-                           "cost":  5,
-                           "bonds":  [
-                                         "trailblaze-silver-rail",
-                                         "high-cloud-quintet",
-                                         "twin-dragons-call"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "dan-heng-permansor-terrae",
-                           "name":  "Dan Heng • Permansor Terrae",
-                           "cost":  5,
-                           "bonds":  [
-                                         "twin-dragons-call"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "evanescia",
-                           "name":  "Evanescia",
-                           "cost":  2,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "energy"
-                                     ]
-                       },
-                       {
-                           "id":  "evernight",
-                           "name":  "Evernight",
-                           "cost":  1,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "intertwined-dreamscapes",
-                                         "summon"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "feixiao",
-                           "name":  "Feixiao",
-                           "cost":  3,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "follow-up-atk"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "firefly",
-                           "name":  "Firefly",
-                           "cost":  2,
-                           "bonds":  [
-                                         "stellaron-hunters",
-                                         "break"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "fu-xuan",
-                           "name":  "Fu Xuan",
-                           "cost":  3,
-                           "bonds":  [
-                                         "little-giant",
-                                         "counter",
-                                         "defender"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "fugue",
-                           "name":  "Fugue",
-                           "cost":  1,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "break"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "guinaifen",
-                           "name":  "Guinaifen",
-                           "cost":  1,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "dot"
-                                     ]
-                       },
-                       {
-                           "id":  "hanya",
-                           "name":  "Hanya",
-                           "cost":  4,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "combo"
-                                     ]
-                       },
-                       {
-                           "id":  "himeko-nova",
-                           "name":  "Himeko • Nova",
-                           "cost":  4,
-                           "bonds":  [
-                                         "trailblaze-silver-rail",
-                                         "energy"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "huohuo",
-                           "name":  "Huohuo",
-                           "cost":  4,
-                           "bonds":  [
-                                         "little-giant",
-                                         "energy",
-                                         "heal"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "hyacine",
-                           "name":  "Hyacine",
-                           "cost":  4,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "summon",
-                                         "heal"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "hysilens",
-                           "name":  "Hysilens",
-                           "cost":  2,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "dot"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "jade",
-                           "name":  "Jade",
-                           "cost":  5,
-                           "bonds":  [
-                                         "astropolis-merchant-guild",
-                                         "aoe-atk",
-                                         "black-market-manager"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "jiaoqiu",
-                           "name":  "Jiaoqiu",
-                           "cost":  3,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "dot"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "jing-yuan",
-                           "name":  "Jing Yuan",
-                           "cost":  1,
-                           "bonds":  [
-                                         "high-cloud-quintet",
-                                         "summon"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "jingliu",
-                           "name":  "Jingliu",
-                           "cost":  3,
-                           "bonds":  [
-                                         "high-cloud-quintet",
-                                         "combo"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "kafka",
-                           "name":  "Kafka",
-                           "cost":  5,
-                           "bonds":  [
-                                         "stellaron-hunters",
-                                         "dot"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "lingsha",
-                           "name":  "Lingsha",
-                           "cost":  1,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "aoe-atk",
-                                         "heal"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "luocha",
-                           "name":  "Luocha",
-                           "cost":  3,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "heal"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "march-7th-the-hunt",
-                           "name":  "March 7th (The Hunt)",
-                           "cost":  1,
-                           "bonds":  [
-                                         "trailblaze-silver-rail",
-                                         "follow-up-atk"
-                                     ]
-                       },
-                       {
-                           "id":  "mortenax-blade",
-                           "name":  "Mortenax Blade",
-                           "cost":  4,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "stellaron-hunters",
-                                         "aoe-atk"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "mydei",
-                           "name":  "Mydei",
-                           "cost":  2,
-                           "bonds":  [
-                                         "beast-garden",
-                                         "the-grand-restaurant",
-                                         "counter"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "natasha",
-                           "name":  "Natasha",
-                           "cost":  2,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "dot",
-                                         "heal"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "pearl",
-                           "name":  "Pearl",
-                           "cost":  1,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "astropolis-merchant-guild",
-                                         "defender"
-                                     ]
-                       },
-                       {
-                           "id":  "phainon",
-                           "name":  "Phainon",
-                           "cost":  5,
-                           "bonds":  [
-                                         "the-grand-restaurant",
-                                         "flame-reaver"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "rappa",
-                           "name":  "Rappa",
-                           "cost":  3,
-                           "bonds":  [
-                                         "girls-band",
-                                         "break"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "robin",
-                           "name":  "Robin",
-                           "cost":  2,
-                           "bonds":  [
-                                         "girls-band",
-                                         "follow-up-atk"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "robin-summeretto",
-                           "name":  "Robin • Summeretto",
-                           "cost":  2,
-                           "bonds":  [
-                                         "astropolis-merchant-guild",
-                                         "summon",
-                                         "energy"
-                                     ]
-                       },
-                       {
-                           "id":  "serval",
-                           "name":  "Serval",
-                           "cost":  4,
-                           "bonds":  [
-                                         "girls-band",
-                                         "dot"
-                                     ]
-                       },
-                       {
-                           "id":  "silver-wolf-lv-999",
-                           "name":  "Silver Wolf LV.999",
-                           "cost":  3,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "stellaron-hunters",
-                                         "elation"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "sparkle",
-                           "name":  "Sparkle",
-                           "cost":  2,
-                           "bonds":  [
-                                         "intertwined-dreamscapes",
-                                         "little-giant",
-                                         "elation"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "sparxie",
-                           "name":  "Sparxie",
-                           "cost":  1,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "girls-band",
-                                         "elation"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "sunday",
-                           "name":  "Sunday",
-                           "cost":  2,
-                           "bonds":  [
-                                         "phantasmoon-games",
-                                         "trailblaze-silver-rail",
-                                         "combo"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "the-dahlia",
-                           "name":  "The Dahlia",
-                           "cost":  3,
-                           "bonds":  [
-                                         "intertwined-dreamscapes",
-                                         "break"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "the-herta",
-                           "name":  "The Herta",
-                           "cost":  2,
-                           "bonds":  [
-                                         "galactic-voyager",
-                                         "aoe-atk"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "topaz-and-numby",
-                           "name":  "Topaz \u0026 Numby",
-                           "cost":  1,
-                           "bonds":  [
-                                         "astropolis-merchant-guild",
-                                         "follow-up-atk"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "trailblazer-elation",
-                           "name":  "Trailblazer (Elation)",
-                           "cost":  3,
-                           "bonds":  [
-                                         "trailblaze-silver-rail",
-                                         "stellaron-hunters",
-                                         "energy"
-                                     ],
-                           "positioning":  "offField"
-                       },
-                       {
-                           "id":  "tribbie",
-                           "name":  "Tribbie",
-                           "cost":  4,
-                           "bonds":  [
-                                         "little-giant",
-                                         "follow-up-atk"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "welt",
-                           "name":  "Welt",
-                           "cost":  1,
-                           "bonds":  [
-                                         "trailblaze-silver-rail",
-                                         "aoe-atk"
-                                     ],
-                           "positioning":  "onField"
-                       },
-                       {
-                           "id":  "xueyi",
-                           "name":  "Xueyi",
-                           "cost":  5,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "break"
-                                     ]
-                       },
-                       {
-                           "id":  "yao-guang",
-                           "name":  "Yao Guang",
-                           "cost":  3,
-                           "bonds":  [
-                                         "astropolis-merchant-guild",
-                                         "elation"
-                                     ],
-                           "positioning":  "both"
-                       },
-                       {
-                           "id":  "yunli",
-                           "name":  "Yunli",
-                           "cost":  2,
-                           "bonds":  [
-                                         "xianzhou-fleet",
-                                         "counter"
-                                     ],
-                           "positioning":  "offField"
-                       }
-                   ],
-    "bonds":  [
-                  {
-                      "id":  "phantasmoon-games",
-                      "name":  "Phantasmoon Games",
-                      "type":  "faction",
-                      "effect":  "At the start of each game, presents a different rule set. Wishpower grants progress toward crystal ore after combat; Experience grants XP at new nodes and bonuses per Store level; Roll-Call grants a stat bonus each round. Members gain On/Off-Field Strength.",
-                      "members":  [
-                                      "pearl",
-                                      "sparxie",
-                                      "evanescia",
-                                      "sunday",
-                                      "silver-wolf-lv-999",
-                                      "mortenax-blade",
-                                      "ashveil"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  3
-                                         },
-                                         {
-                                             "count":  5
-                                         },
-                                         {
-                                             "count":  7
-                                         },
-                                         {
-                                             "count":  10
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "beast-garden",
-                      "name":  "Beast Garden",
-                      "type":  "faction",
-                      "effect":  "Gain Chimera Energy per node and recruit chimeras. Two character-exclusive chimeras can combine to raise their star level. Bond members gain On/Off-Field Strength.",
-                      "members":  [
-                                      "anaxa",
-                                      "evernight",
-                                      "hysilens",
-                                      "mydei",
-                                      "cipher",
-                                      "hyacine",
-                                      "aglaea"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  3,
-                                             "effect":  "Recruit a chimera for every 4 Chimera Energy."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "Recruit for every 3 Energy; unlock more chimera types and 1 refresh."
-                                         },
-                                         {
-                                             "count":  7,
-                                             "effect":  "Recruit for every 2 Energy; each chimera star adds 150% multiplier and 40 SPD."
-                                         },
-                                         {
-                                             "count":  10,
-                                             "effect":  "All Chimeras Assemble."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "xianzhou-fleet",
-                      "name":  "Xianzhou Fleet",
-                      "type":  "faction",
-                      "effect":  "Summons Starskiff. Before combat, some basic equipment of members becomes advanced. Equipment raises Fleet Level; each equipment piece adds 20 Starskiff SPD and 4% member DMG Amplification.",
-                      "members":  [
-                                      "guinaifen",
-                                      "lingsha",
-                                      "yunli",
-                                      "feixiao",
-                                      "jiaoqiu",
-                                      "hanya",
-                                      "xueyi"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Convert 1 basic equipment piece."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "Convert 3 basic pieces into recommended equipment; Starskiff deals True DMG based on member damage."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "Convert all basic equipment."
-                                         },
-                                         {
-                                             "count":  9,
-                                             "effect":  "All basic equipment becomes privileged equipment."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "trailblaze-silver-rail",
-                      "name":  "Trailblaze Silver Rail",
-                      "type":  "faction",
-                      "effect":  "Accumulate Trailblaze Power after each combat to buy characters and items from the Trailblaze Store. Higher Bond levels unlock rarer goods.",
-                      "members":  [
-                                      "march-7th-the-hunt",
-                                      "welt",
-                                      "sunday",
-                                      "trailblazer-elation",
-                                      "himeko-nova",
-                                      "dan-heng-imbibitor-lunae"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "20 Trailblaze Power."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "45 Trailblaze Power; goods improve."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "75 Trailblaze Power; goods improve and Bond-exclusive Components appear."
-                                         },
-                                         {
-                                             "count":  8,
-                                             "effect":  "125 Trailblaze Power."
-                                         },
-                                         {
-                                             "count":  10,
-                                             "effect":  "225 Trailblaze Power."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "astropolis-merchant-guild",
-                      "name":  "Astropolis Merchant Guild",
-                      "type":  "faction",
-                      "effect":  "Each deployed 3-star member activates one Bond level. Members provide Bond allies 2% Lucky Strike Rate and Lucky Strike DMG, increased by star rating. Their shop appearance rate does not fall as Store level rises.",
-                      "members":  [
-                                      "pearl",
-                                      "topaz-and-numby",
-                                      "robin-summeretto",
-                                      "yao-guang",
-                                      "aventurine-waveflair",
-                                      "jade"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Bond levels scale with the number of deployed 3-star members."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "high-cloud-quintet",
-                      "name":  "High-Cloud Quintet",
-                      "type":  "faction",
-                      "effect":  "Increases member DMG Amplification and summons Quintet Joint on the action bar. It attacks all enemies, grants stackable squad DMG Amplification, and advances after a member acts.",
-                      "members":  [
-                                      "jing-yuan",
-                                      "bailu",
-                                      "jingliu",
-                                      "blade",
-                                      "dan-heng-imbibitor-lunae"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Quintet Joint deals 300% base DMG and grants 10% DMG Amplification."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "250 SPD, 600% multiplier, 20% DMG Amplification."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "300 SPD, 1200% multiplier, 40% DMG Amplification."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "400 SPD, 2400% multiplier, 60% DMG Amplification."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "stellaron-hunters",
-                      "name":  "Stellaron Hunters",
-                      "type":  "faction",
-                      "effect":  "Elio reveals three advanced Script Equipment pieces for the match. Bond levels unlock and distribute them. Equipment grants DMG Amplification to its wearer and squad; the effect doubles for a Stellaron Hunter.",
-                      "members":  [
-                                      "firefly",
-                                      "silver-wolf-lv-999",
-                                      "trailblazer-elation",
-                                      "mortenax-blade",
-                                      "kafka"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Unlock 1 piece; 20% wearer / 8% squad DMG Amplification."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "Unlock 2 pieces."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "Unlock 3 pieces; 30% wearer / 12% squad DMG Amplification."
-                                         },
-                                         {
-                                             "count":  7,
-                                             "effect":  "Bond equipment becomes privileged; 60% wearer / 24% squad DMG Amplification."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "the-grand-restaurant",
-                      "name":  "The Grand Restaurant",
-                      "type":  "faction",
-                      "effect":  "Each match provides Signature Dish Components that only Grand Restaurant members can equip. Total member star rating determines Restaurant Star Rating and meal strength.",
-                      "members":  [
-                                      "mydei",
-                                      "castorice",
-                                      "cyrene",
-                                      "phainon"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Obtain first Meal Component."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "Obtain second Meal Component."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "Meal Components gain extra bonuses."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "intertwined-dreamscapes",
-                      "name":  "Intertwined Dreamscapes",
-                      "type":  "faction",
-                      "effect":  "Select two members. After their combined 12 actions, Dance of Two triggers a simultaneous attack.",
-                      "members":  [
-                                      "black-swan",
-                                      "evernight",
-                                      "sparkle",
-                                      "the-dahlia",
-                                      "acheron"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Dance of Two triggers after 12 combined actions."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "Dancers grant each other 40% On/Off-Field Strength and 20% SPD Amplification conversion."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "80% On/Off-Field Strength and 40% SPD conversion."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "120% On/Off-Field Strength and 60% SPD conversion."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "galactic-voyager",
-                      "name":  "Galactic Voyager",
-                      "type":  "faction",
-                      "effect":  "Members boost selected squad stats. The bonus increases with each Galactic Voyager on the field; Galactic Voyager members receive double the boost.",
-                      "members":  [
-                                      "boothill",
-                                      "fugue",
-                                      "natasha",
-                                      "the-herta",
-                                      "luocha",
-                                      "aventurine",
-                                      "clara"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "100% bonus."
-                                         },
-                                         {
-                                             "count":  2,
-                                             "effect":  "120% bonus."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "140% bonus."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "170% bonus."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "200% bonus."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "240% bonus."
-                                         },
-                                         {
-                                             "count":  7,
-                                             "effect":  "290% bonus."
-                                         },
-                                         {
-                                             "count":  8,
-                                             "effect":  "350% bonus."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "little-giant",
-                      "name":  "Little Giant",
-                      "type":  "faction",
-                      "effect":  "Increases damage enemies take and reduces damage they deal. Bond stacks increase Height and improve its effects.",
-                      "members":  [
-                                      "cerydra",
-                                      "sparkle",
-                                      "fu-xuan",
-                                      "huohuo",
-                                      "tribbie"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "1 Height; enemies take 12% more and deal 6% less DMG."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "2 Height; enemies take 24% more and deal 12% less."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "3 Height; enemies take 36% more and deal 18% less."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "4 Height; enemies take 48% more and deal 24% less."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "6 Height; enemies take 60% more and deal 30% less."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "girls-band",
-                      "name":  "Girls Band",
-                      "type":  "faction",
-                      "effect":  "Activates only with exactly 1 or 4 Girls Band characters on the field. Each member supplies a unique squad effect.",
-                      "members":  [
-                                      "sparxie",
-                                      "robin",
-                                      "rappa",
-                                      "serval"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Solo: gain that member\u0027s effect."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "Full ensemble: all members provide triple effects."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "combo",
-                      "name":  "Combo",
-                      "type":  "school",
-                      "effect":  "Increases Lucky Strike Rate. Generates a Combo Tile that provides Basic ATK/Skill DMG Amplification and Combo Rate. First Basic ATK or Skill consumes Combo Rate for an extra turn.",
-                      "members":  [
-                                      "anaxa",
-                                      "cerydra",
-                                      "bailu",
-                                      "sunday",
-                                      "jingliu",
-                                      "hanya",
-                                      "aglaea"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "10% Combo Rate."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "20% Combo Rate; off-field Combo Tile; extra-turn attack deals 30% original DMG as True DMG."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "30% Combo Rate; extra-turn True DMG rises to 60%."
-                                         },
-                                         {
-                                             "count":  8,
-                                             "effect":  "40% Combo Rate; extra-turn True DMG rises to 90%."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "follow-up-atk",
-                      "name":  "Follow-Up ATK",
-                      "type":  "school",
-                      "effect":  "Enemy damage accumulates KO Value toward Execution. Members gain On/Off-Field Strength and accumulate additional KO Value when they attack.",
-                      "members":  [
-                                      "march-7th-the-hunt",
-                                      "topaz-and-numby",
-                                      "robin",
-                                      "feixiao",
-                                      "aventurine",
-                                      "tribbie",
-                                      "ashveil"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  3,
-                                             "effect":  "20% of damage taken by enemies accumulates as KO Value."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "30% accumulation."
-                                         },
-                                         {
-                                             "count":  7,
-                                             "effect":  "50% accumulation; KO deals Quantum Additional DMG equal to 800% base DMG to adjacent targets."
-                                         },
-                                         {
-                                             "count":  10,
-                                             "effect":  "100% accumulation; 1600% adjacent multiplier; each KO target triggers 3000% base Quantum DMG to all enemies."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "dot",
-                      "name":  "DoT",
-                      "type":  "school",
-                      "effect":  "Increases DoT Amplification and summons Crimson Thorns. It applies random DoT and finalizes enemy DoTs. Ally DoT application increases its finalization multiplier and advances its action. Squad gains DMG Mitigation.",
-                      "members":  [
-                                      "black-swan",
-                                      "guinaifen",
-                                      "hysilens",
-                                      "natasha",
-                                      "jiaoqiu",
-                                      "serval",
-                                      "kafka"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  3,
-                                             "effect":  "Crimson Thorns attacks all enemies, applies random DoT and finalizes DoTs; each ally DoT application adds 40% finalization multiplier and 5% action advance; squad gains 20% DMG Mitigation."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "Crimson Thorns reaches 300 SPD."
-                                         },
-                                         {
-                                             "count":  7,
-                                             "effect":  "Crimson Thorns also deals one instance of applied DoT damage on its action."
-                                         },
-                                         {
-                                             "count":  9,
-                                             "effect":  "Crimson Thorns reaches 500 SPD, 2000% base DMG multiplier and 600% calculation multiplier."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "aoe-atk",
-                      "name":  "AoE ATK",
-                      "type":  "school",
-                      "effect":  "Increases member DMG Amplification and creates Soul, which transfers damage for the enemy with the highest Max HP.",
-                      "members":  [
-                                      "lingsha",
-                                      "welt",
-                                      "the-herta",
-                                      "cipher",
-                                      "acheron",
-                                      "mortenax-blade",
-                                      "jade"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Soul damage-transfer efficiency 15%."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "20% transfer; bosses take 50% more DMG."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "25% transfer; Soul records 35% of non-True DMG received, increased by 100% per target hit. Soul acts at 300 SPD or on defeat to deal recorded True DMG across enemies; bosses take 50% more."
-                                         },
-                                         {
-                                             "count":  8,
-                                             "effect":  "30% transfer; recorded ratio 50%; bosses take 50% more."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "break",
-                      "name":  "Break",
-                      "type":  "school",
-                      "effect":  "Increases Break DMG and SPD Amplification. Enemies gain Multi-Toughness bars; each depleted bar triggers Weakness Break DMG again.",
-                      "members":  [
-                                      "boothill",
-                                      "fugue",
-                                      "firefly",
-                                      "rappa",
-                                      "the-dahlia",
-                                      "xueyi"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Multi-Toughness bar starts at 60% of initial Toughness; each subsequent bar grows by 130%, capped at 400%."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "Bar starts at 52%."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "Bar starts at 44%."
-                                         },
-                                         {
-                                             "count":  8,
-                                             "effect":  "Bar starts at 36%."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "elation",
-                      "name":  "Elation",
-                      "type":  "school",
-                      "effect":  "Increases Elation members\u0027 Lucky Strike Rate and SPD Amplification. Summons Aha during preparation with three random basic equipment pieces. Aha equipment can be upgraded; Aha Items can appear in the Store and Aha participates in Aha Instant.",
-                      "members":  [
-                                      "sparxie",
-                                      "sparkle",
-                                      "silver-wolf-lv-999",
-                                      "yao-guang",
-                                      "aeon-star-aha",
-                                      "aventurine-waveflair"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  3,
-                                             "effect":  "Summon Aha and activate the Elation benefits."
-                                         },
-                                         {
-                                             "count":  5,
-                                             "effect":  "2-star Aha, 2 equipment slots; Aha Items appear."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "3-star Aha, 3 equipment slots and more Aha Items."
-                                         },
-                                         {
-                                             "count":  8,
-                                             "effect":  "4-star Aha, 4 equipment slots and high chance of Prismatic crystal ore."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "counter",
-                      "name":  "Counter",
-                      "type":  "school",
-                      "effect":  "On-field Counter member with the most equipment becomes Counter King, attracts attacks and deals Counter DMG. Each off-field Counter member grants 30% DMG Amplification and 10% HP Amplification to the King. Counter members can Provoke enemies.",
-                      "members":  [
-                                      "mydei",
-                                      "yunli",
-                                      "fu-xuan",
-                                      "blade",
-                                      "clara"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "500% base Counter DMG; Provoke increases all enemy damage taken by 20%."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "800% Counter DMG; Provoke increases damage taken by 40%."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "1200% Counter DMG; Provoke increases damage taken by 80%."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "summon",
-                      "name":  "Summon",
-                      "type":  "school",
-                      "effect":  "Increases members\u0027 On/Off-Field Strength and grants 20% HP Amplification. Activates Summon-exclusive Character Empowerment, enhanced by Summon Power.",
-                      "members":  [
-                                      "evernight",
-                                      "jing-yuan",
-                                      "robin-summeretto",
-                                      "castorice",
-                                      "cyrene",
-                                      "hyacine"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2
-                                         },
-                                         {
-                                             "count":  4
-                                         },
-                                         {
-                                             "count":  6
-                                         },
-                                         {
-                                             "count":  8
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "energy",
-                      "name":  "Energy",
-                      "type":  "school",
-                      "effect":  "Squad gains 10% DMG Amplification and accumulates Charge after Ultimates. At 5 Charge, Energy members immediately activate their Ultimates and gain extra DMG Amplification.",
-                      "members":  [
-                                      "evanescia",
-                                      "robin-summeretto",
-                                      "trailblazer-elation",
-                                      "himeko-nova",
-                                      "huohuo"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Activate Ultimates of 2 Energy characters; Energy members gain 25% DMG Amplification."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "Activate all Energy Ultimates; members gain 50% DMG Amplification."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "Activate all squad Ultimates; Energy members gain 100% DMG Amplification."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "heal",
-                      "name":  "Heal",
-                      "type":  "school",
-                      "effect":  "Increases squad DMG Mitigation and Heal members\u0027 Healing Strength.",
-                      "members":  [
-                                      "lingsha",
-                                      "bailu",
-                                      "natasha",
-                                      "luocha",
-                                      "huohuo",
-                                      "hyacine"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "12% DMG Mitigation and increased Healing Strength."
-                                         },
-                                         {
-                                             "count":  4,
-                                             "effect":  "Additional 12% DMG Mitigation and increased Healing Strength."
-                                         },
-                                         {
-                                             "count":  6,
-                                             "effect":  "Additional 12% DMG Mitigation and increased Healing Strength."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "defender",
-                      "name":  "Defender",
-                      "type":  "school",
-                      "effect":  "Increases squad Shield Strength. After a Defender uses Ultimate, heals on-field allies based on the unit\u0027s Max HP and DEF.",
-                      "members":  [
-                                      "pearl",
-                                      "fu-xuan",
-                                      "aventurine"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  2,
-                                             "effect":  "Ultimate heal scales with 50% Max HP + 100% DEF."
-                                         },
-                                         {
-                                             "count":  3,
-                                             "effect":  "Ultimate heal scales with 90% Max HP + 160% DEF."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "twin-dragons-call",
-                      "name":  "Twin Dragons\u0027 Call",
-                      "type":  "independent",
-                      "effect":  "Imbibitor Lunae summons an off-field Permansor Terrae of the same star rating and copies equipment effects. Their actions charge a combined attack that damages enemies and provides Shields.",
-                      "members":  [
-                                      "dan-heng-imbibitor-lunae",
-                                      "dan-heng-permansor-terrae"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Summons Permansor Terrae when combat starts."
-                                         },
-                                         {
-                                             "count":  2,
-                                             "effect":  "Permansor Terrae can equip 1/2/3 pieces at 1/2/3 stars."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "flame-reaver",
-                      "name":  "Flame Reaver",
-                      "type":  "independent",
-                      "effect":  "Drag a character to Phainon during preparation to convert them into Coreflame and permanently gain Torchflame points. Chrysos Heirs yield 30% extra. In combat, Flame Reaver can steal Max Challenge progress and trigger Apocalypse at the limit.",
-                      "members":  [
-                                      "phainon"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Convert one character during each preparation phase; Chrysos Heirs yield 30% extra."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "galaxy-ranger",
-                      "name":  "Galaxy Ranger",
-                      "type":  "independent",
-                      "effect":  "When Ashveil is on the field, designate one on-field character as Galaxy Ranger. Star rating increases that character\u0027s DMG and SPD Amplification.",
-                      "members":  [
-                                      "ashveil"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Appoint one on-field character."
-                                         },
-                                         {
-                                             "count":  2,
-                                             "effect":  "Each Galaxy Ranger provides 12% DMG and SPD Amplification; 2/3/4-star characters provide 2/4/8 times the amount."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "black-market-manager",
-                      "name":  "Black Market Manager",
-                      "type":  "independent",
-                      "effect":  "Jade opens a Black Market Store. It sells one signature item with unlimited purchases plus rotating items refreshed at each node.",
-                      "members":  [
-                                      "jade"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "1/2/3-star Jade sells 1/2/3 types of normal items refreshed with each node."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "ingenious-artificer",
-                      "name":  "Ingenious Artificer",
-                      "type":  "independent",
-                      "effect":  "Every two new nodes, Clara performs an enhanced modification on Svarog. The first modification occurs immediately; the first three can be triggered by entering one new node.",
-                      "members":  [
-                                      "clara"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Clara provides Svarog modification modules; each modification grants Clara 6% DMG Amplification."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "master-of-phantasia",
-                      "name":  "Master of Phantasia",
-                      "type":  "independent",
-                      "effect":  "Aeon ★ Aha accumulates Phantasmoon Power and increases cost. Total star rating of Phantasmoon Games or Elation characters helps Aha ascend to a 7-cost Aeon of Elation, improving Store miracles and Aha items.",
-                      "members":  [
-                                      "aeon-star-aha"
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "When Aha increases cost, Aha\u0027s Store miracle also gains strength."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "joint-follow-up-atk",
-                      "name":  "Joint Follow-Up ATK",
-                      "type":  "independent",
-                      "effect":  "Only affects Follow-Up ATK characters.",
-                      "members":  [
-
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "After acting, 15% chance to advance action by 100%."
-                                         },
-                                         {
-                                             "count":  2,
-                                             "effect":  "Accumulated KO Value becomes 200% of its original value."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "four-dimensional-frenzy",
-                      "name":  "Four-Dimensional Frenzy",
-                      "type":  "independent",
-                      "effect":  "Only affects 4-cost characters.",
-                      "members":  [
-
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Gain 15% DMG Amplification, SPD Amplification, On/Off-Field Strength, Lucky Strike Rate and Lucky Strike DMG."
-                                         },
-                                         {
-                                             "count":  2,
-                                             "effect":  "Gain one 4-Cost Employment Contract in each node."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "star-hunt-oath",
-                      "name":  "Star Hunt Oath",
-                      "type":  "independent",
-                      "effect":  "Grants bonus stats based on other characters in the same row.",
-                      "members":  [
-
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Other characters in the same row grant this character 5% DMG and SPD Amplification; 2/3/4-star characters provide 2/4/8 times the bonus."
-                                         },
-                                         {
-                                             "count":  2,
-                                             "effect":  "All characters on the field can provide buffs for this character."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "deliverer",
-                      "name":  "Deliverer",
-                      "type":  "independent",
-                      "effect":  "A character becomes Deliverer.",
-                      "members":  [
-
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Gains all non-independent Bond effects activated by on-field characters, without changing the number of characters needed to activate those Bonds."
-                                         }
-                                     ]
-                  },
-                  {
-                      "id":  "apprenticeship",
-                      "name":  "Apprenticeship",
-                      "type":  "independent",
-                      "effect":  "Select another character on the field as Shifu.",
-                      "members":  [
-
-                                  ],
-                      "thresholds":  [
-                                         {
-                                             "count":  1,
-                                             "effect":  "Benefits from the Shifu\u0027s non-independent Bond effect."
-                                         }
-                                     ]
-                  }
-              ]
+  "version": "4.7",
+  "season": "Voyage Into the Canvas",
+  "characters": [
+    {
+      "id": "acheron",
+      "name": "Acheron",
+      "cost": 4,
+      "bonds": [
+        "intertwined-dreamscapes",
+        "aoe-atk"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "aeon-star-aha",
+      "name": "Aeon ★ Aha",
+      "cost": [
+        4,
+        5,
+        7
+      ],
+      "bonds": [
+        "elation",
+        "master-of-phantasia"
+      ],
+      "costNote": "Starts at 4/5 coins depending on state; can ascend to 7-cost through Master of Phantasia.",
+      "positioning": "onField"
+    },
+    {
+      "id": "aglaea",
+      "name": "Aglaea",
+      "cost": 5,
+      "bonds": [
+        "beast-garden",
+        "combo"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "anaxa",
+      "name": "Anaxa",
+      "cost": 1,
+      "bonds": [
+        "beast-garden",
+        "combo"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "ashveil",
+      "name": "Ashveil",
+      "cost": 5,
+      "bonds": [
+        "phantasmoon-games",
+        "follow-up-atk",
+        "galaxy-ranger"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "aventurine",
+      "name": "Aventurine",
+      "cost": 4,
+      "bonds": [
+        "galactic-voyager",
+        "follow-up-atk",
+        "defender"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "aventurine-waveflair",
+      "name": "Aventurine • Waveflair",
+      "cost": 4,
+      "bonds": [
+        "astropolis-merchant-guild",
+        "elation"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "bailu",
+      "name": "Bailu",
+      "cost": 2,
+      "bonds": [
+        "high-cloud-quintet",
+        "combo",
+        "heal"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "black-swan",
+      "name": "Black Swan",
+      "cost": 1,
+      "bonds": [
+        "intertwined-dreamscapes",
+        "dot"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "cost": 4,
+      "bonds": [
+        "high-cloud-quintet",
+        "counter"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "boothill",
+      "name": "Boothill",
+      "cost": 1,
+      "bonds": [
+        "galactic-voyager",
+        "break"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "castorice",
+      "name": "Castorice",
+      "cost": 3,
+      "bonds": [
+        "the-grand-restaurant",
+        "summon"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "cerydra",
+      "name": "Cerydra",
+      "cost": 1,
+      "bonds": [
+        "little-giant",
+        "combo"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "cipher",
+      "name": "Cipher",
+      "cost": 3,
+      "bonds": [
+        "beast-garden",
+        "aoe-atk"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "clara",
+      "name": "Clara",
+      "cost": 5,
+      "bonds": [
+        "galactic-voyager",
+        "counter",
+        "ingenious-artificer"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "cyrene",
+      "name": "Cyrene",
+      "cost": 4,
+      "bonds": [
+        "the-grand-restaurant",
+        "summon"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "dan-heng-imbibitor-lunae",
+      "name": "Dan Heng • Imbibitor Lunae",
+      "cost": 5,
+      "bonds": [
+        "trailblaze-silver-rail",
+        "high-cloud-quintet",
+        "twin-dragons-call"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "dan-heng-permansor-terrae",
+      "name": "Dan Heng • Permansor Terrae",
+      "cost": 5,
+      "bonds": [
+        "twin-dragons-call"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "evanescia",
+      "name": "Evanescia",
+      "cost": 2,
+      "bonds": [
+        "phantasmoon-games",
+        "energy"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "evernight",
+      "name": "Evernight",
+      "cost": 1,
+      "bonds": [
+        "beast-garden",
+        "intertwined-dreamscapes",
+        "summon"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "feixiao",
+      "name": "Feixiao",
+      "cost": 3,
+      "bonds": [
+        "xianzhou-fleet",
+        "follow-up-atk"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "cost": 2,
+      "bonds": [
+        "stellaron-hunters",
+        "break"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "fu-xuan",
+      "name": "Fu Xuan",
+      "cost": 3,
+      "bonds": [
+        "little-giant",
+        "counter",
+        "defender"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "fugue",
+      "name": "Fugue",
+      "cost": 1,
+      "bonds": [
+        "galactic-voyager",
+        "break"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "guinaifen",
+      "name": "Guinaifen",
+      "cost": 1,
+      "bonds": [
+        "xianzhou-fleet",
+        "dot"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "hanya",
+      "name": "Hanya",
+      "cost": 4,
+      "bonds": [
+        "xianzhou-fleet",
+        "combo"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "himeko-nova",
+      "name": "Himeko • Nova",
+      "cost": 4,
+      "bonds": [
+        "trailblaze-silver-rail",
+        "energy"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "huohuo",
+      "name": "Huohuo",
+      "cost": 4,
+      "bonds": [
+        "little-giant",
+        "energy",
+        "heal"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "hyacine",
+      "name": "Hyacine",
+      "cost": 4,
+      "bonds": [
+        "beast-garden",
+        "summon",
+        "heal"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "hysilens",
+      "name": "Hysilens",
+      "cost": 2,
+      "bonds": [
+        "beast-garden",
+        "dot"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "cost": 5,
+      "bonds": [
+        "astropolis-merchant-guild",
+        "aoe-atk",
+        "black-market-manager"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "jiaoqiu",
+      "name": "Jiaoqiu",
+      "cost": 3,
+      "bonds": [
+        "xianzhou-fleet",
+        "dot"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "jing-yuan",
+      "name": "Jing Yuan",
+      "cost": 1,
+      "bonds": [
+        "high-cloud-quintet",
+        "summon"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "jingliu",
+      "name": "Jingliu",
+      "cost": 3,
+      "bonds": [
+        "high-cloud-quintet",
+        "combo"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "cost": 5,
+      "bonds": [
+        "stellaron-hunters",
+        "dot"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "lingsha",
+      "name": "Lingsha",
+      "cost": 1,
+      "bonds": [
+        "xianzhou-fleet",
+        "aoe-atk",
+        "heal"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "luocha",
+      "name": "Luocha",
+      "cost": 3,
+      "bonds": [
+        "galactic-voyager",
+        "heal"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "march-7th-the-hunt",
+      "name": "March 7th (The Hunt)",
+      "cost": 1,
+      "bonds": [
+        "trailblaze-silver-rail",
+        "follow-up-atk"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "mortenax-blade",
+      "name": "Mortenax Blade",
+      "cost": 4,
+      "bonds": [
+        "phantasmoon-games",
+        "stellaron-hunters",
+        "aoe-atk"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "mydei",
+      "name": "Mydei",
+      "cost": 2,
+      "bonds": [
+        "beast-garden",
+        "the-grand-restaurant",
+        "counter"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "natasha",
+      "name": "Natasha",
+      "cost": 2,
+      "bonds": [
+        "galactic-voyager",
+        "dot",
+        "heal"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "cost": 1,
+      "bonds": [
+        "phantasmoon-games",
+        "astropolis-merchant-guild",
+        "defender"
+      ]
+    },
+    {
+      "id": "phainon",
+      "name": "Phainon",
+      "cost": 5,
+      "bonds": [
+        "the-grand-restaurant",
+        "flame-reaver"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "rappa",
+      "name": "Rappa",
+      "cost": 3,
+      "bonds": [
+        "girls-band",
+        "break"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "robin",
+      "name": "Robin",
+      "cost": 2,
+      "bonds": [
+        "girls-band",
+        "follow-up-atk"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "robin-summeretto",
+      "name": "Robin • Summeretto",
+      "cost": 2,
+      "bonds": [
+        "astropolis-merchant-guild",
+        "summon",
+        "energy"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "serval",
+      "name": "Serval",
+      "cost": 4,
+      "bonds": [
+        "girls-band",
+        "dot"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "silver-wolf-lv-999",
+      "name": "Silver Wolf LV.999",
+      "cost": 3,
+      "bonds": [
+        "phantasmoon-games",
+        "stellaron-hunters",
+        "elation"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "cost": 2,
+      "bonds": [
+        "intertwined-dreamscapes",
+        "little-giant",
+        "elation"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "sparxie",
+      "name": "Sparxie",
+      "cost": 1,
+      "bonds": [
+        "phantasmoon-games",
+        "girls-band",
+        "elation"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "sunday",
+      "name": "Sunday",
+      "cost": 2,
+      "bonds": [
+        "phantasmoon-games",
+        "trailblaze-silver-rail",
+        "combo"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "the-dahlia",
+      "name": "The Dahlia",
+      "cost": 3,
+      "bonds": [
+        "intertwined-dreamscapes",
+        "break"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "the-herta",
+      "name": "The Herta",
+      "cost": 2,
+      "bonds": [
+        "galactic-voyager",
+        "aoe-atk"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "topaz-and-numby",
+      "name": "Topaz & Numby",
+      "cost": 1,
+      "bonds": [
+        "astropolis-merchant-guild",
+        "follow-up-atk"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "trailblazer-elation",
+      "name": "Trailblazer (Elation)",
+      "cost": 3,
+      "bonds": [
+        "trailblaze-silver-rail",
+        "stellaron-hunters",
+        "energy"
+      ],
+      "positioning": "offField"
+    },
+    {
+      "id": "tribbie",
+      "name": "Tribbie",
+      "cost": 4,
+      "bonds": [
+        "little-giant",
+        "follow-up-atk"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "welt",
+      "name": "Welt",
+      "cost": 1,
+      "bonds": [
+        "trailblaze-silver-rail",
+        "aoe-atk"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "xueyi",
+      "name": "Xueyi",
+      "cost": 5,
+      "bonds": [
+        "xianzhou-fleet",
+        "break"
+      ],
+      "positioning": "onField"
+    },
+    {
+      "id": "yao-guang",
+      "name": "Yao Guang",
+      "cost": 3,
+      "bonds": [
+        "astropolis-merchant-guild",
+        "elation"
+      ],
+      "positioning": "both"
+    },
+    {
+      "id": "yunli",
+      "name": "Yunli",
+      "cost": 2,
+      "bonds": [
+        "xianzhou-fleet",
+        "counter"
+      ],
+      "positioning": "offField"
+    }
+  ],
+  "bonds": [
+    {
+      "id": "phantasmoon-games",
+      "name": "Phantasmoon Games",
+      "type": "faction",
+      "effect": "At the start of each game, presents a different rule set. Wishpower grants progress toward crystal ore after combat; Experience grants XP at new nodes and bonuses per Store level; Roll-Call grants a stat bonus each round. Members gain On/Off-Field Strength.",
+      "members": [
+        "pearl",
+        "sparxie",
+        "evanescia",
+        "sunday",
+        "silver-wolf-lv-999",
+        "mortenax-blade",
+        "ashveil"
+      ],
+      "thresholds": [
+        {
+          "count": 3
+        },
+        {
+          "count": 5
+        },
+        {
+          "count": 7
+        },
+        {
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "beast-garden",
+      "name": "Beast Garden",
+      "type": "faction",
+      "effect": "Gain Chimera Energy per node and recruit chimeras. Two character-exclusive chimeras can combine to raise their star level. Bond members gain On/Off-Field Strength.",
+      "members": [
+        "anaxa",
+        "evernight",
+        "hysilens",
+        "mydei",
+        "cipher",
+        "hyacine",
+        "aglaea"
+      ],
+      "thresholds": [
+        {
+          "count": 3,
+          "effect": "Recruit a chimera for every 4 Chimera Energy."
+        },
+        {
+          "count": 5,
+          "effect": "Recruit for every 3 Energy; unlock more chimera types and 1 refresh."
+        },
+        {
+          "count": 7,
+          "effect": "Recruit for every 2 Energy; each chimera star adds 150% multiplier and 40 SPD."
+        },
+        {
+          "count": 10,
+          "effect": "All Chimeras Assemble."
+        }
+      ]
+    },
+    {
+      "id": "xianzhou-fleet",
+      "name": "Xianzhou Fleet",
+      "type": "faction",
+      "effect": "Summons Starskiff. Before combat, some basic equipment of members becomes advanced. Equipment raises Fleet Level; each equipment piece adds 20 Starskiff SPD and 4% member DMG Amplification.",
+      "members": [
+        "guinaifen",
+        "lingsha",
+        "yunli",
+        "feixiao",
+        "jiaoqiu",
+        "hanya",
+        "xueyi"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Convert 1 basic equipment piece."
+        },
+        {
+          "count": 4,
+          "effect": "Convert 3 basic pieces into recommended equipment; Starskiff deals True DMG based on member damage."
+        },
+        {
+          "count": 6,
+          "effect": "Convert all basic equipment."
+        },
+        {
+          "count": 9,
+          "effect": "All basic equipment becomes privileged equipment."
+        }
+      ]
+    },
+    {
+      "id": "trailblaze-silver-rail",
+      "name": "Trailblaze Silver Rail",
+      "type": "faction",
+      "effect": "Accumulate Trailblaze Power after each combat to buy characters and items from the Trailblaze Store. Higher Bond levels unlock rarer goods.",
+      "members": [
+        "march-7th-the-hunt",
+        "welt",
+        "sunday",
+        "trailblazer-elation",
+        "himeko-nova",
+        "dan-heng-imbibitor-lunae"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "20 Trailblaze Power."
+        },
+        {
+          "count": 4,
+          "effect": "45 Trailblaze Power; goods improve."
+        },
+        {
+          "count": 6,
+          "effect": "75 Trailblaze Power; goods improve and Bond-exclusive Components appear."
+        },
+        {
+          "count": 8,
+          "effect": "125 Trailblaze Power."
+        },
+        {
+          "count": 10,
+          "effect": "225 Trailblaze Power."
+        }
+      ]
+    },
+    {
+      "id": "astropolis-merchant-guild",
+      "name": "Astropolis Merchant Guild",
+      "type": "faction",
+      "effect": "Each deployed 3-star member activates one Bond level. Members provide Bond allies 2% Lucky Strike Rate and Lucky Strike DMG, increased by star rating. Their shop appearance rate does not fall as Store level rises.",
+      "members": [
+        "pearl",
+        "topaz-and-numby",
+        "robin-summeretto",
+        "yao-guang",
+        "aventurine-waveflair",
+        "jade"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Bond levels scale with the number of deployed 3-star members."
+        }
+      ]
+    },
+    {
+      "id": "high-cloud-quintet",
+      "name": "High-Cloud Quintet",
+      "type": "faction",
+      "effect": "Increases member DMG Amplification and summons Quintet Joint on the action bar. It attacks all enemies, grants stackable squad DMG Amplification, and advances after a member acts.",
+      "members": [
+        "jing-yuan",
+        "bailu",
+        "jingliu",
+        "blade",
+        "dan-heng-imbibitor-lunae"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Quintet Joint deals 300% base DMG and grants 10% DMG Amplification."
+        },
+        {
+          "count": 3,
+          "effect": "250 SPD, 600% multiplier, 20% DMG Amplification."
+        },
+        {
+          "count": 4,
+          "effect": "300 SPD, 1200% multiplier, 40% DMG Amplification."
+        },
+        {
+          "count": 5,
+          "effect": "400 SPD, 2400% multiplier, 60% DMG Amplification."
+        }
+      ]
+    },
+    {
+      "id": "stellaron-hunters",
+      "name": "Stellaron Hunters",
+      "type": "faction",
+      "effect": "Elio reveals three advanced Script Equipment pieces for the match. Bond levels unlock and distribute them. Equipment grants DMG Amplification to its wearer and squad; the effect doubles for a Stellaron Hunter.",
+      "members": [
+        "firefly",
+        "silver-wolf-lv-999",
+        "trailblazer-elation",
+        "mortenax-blade",
+        "kafka"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Unlock 1 piece; 20% wearer / 8% squad DMG Amplification."
+        },
+        {
+          "count": 3,
+          "effect": "Unlock 2 pieces."
+        },
+        {
+          "count": 5,
+          "effect": "Unlock 3 pieces; 30% wearer / 12% squad DMG Amplification."
+        },
+        {
+          "count": 7,
+          "effect": "Bond equipment becomes privileged; 60% wearer / 24% squad DMG Amplification."
+        }
+      ]
+    },
+    {
+      "id": "the-grand-restaurant",
+      "name": "The Grand Restaurant",
+      "type": "faction",
+      "effect": "Each match provides Signature Dish Components that only Grand Restaurant members can equip. Total member star rating determines Restaurant Star Rating and meal strength.",
+      "members": [
+        "mydei",
+        "castorice",
+        "cyrene",
+        "phainon"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Obtain first Meal Component."
+        },
+        {
+          "count": 3,
+          "effect": "Obtain second Meal Component."
+        },
+        {
+          "count": 4,
+          "effect": "Meal Components gain extra bonuses."
+        }
+      ]
+    },
+    {
+      "id": "intertwined-dreamscapes",
+      "name": "Intertwined Dreamscapes",
+      "type": "faction",
+      "effect": "Select two members. After their combined 12 actions, Dance of Two triggers a simultaneous attack.",
+      "members": [
+        "black-swan",
+        "evernight",
+        "sparkle",
+        "the-dahlia",
+        "acheron"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Dance of Two triggers after 12 combined actions."
+        },
+        {
+          "count": 3,
+          "effect": "Dancers grant each other 40% On/Off-Field Strength and 20% SPD Amplification conversion."
+        },
+        {
+          "count": 4,
+          "effect": "80% On/Off-Field Strength and 40% SPD conversion."
+        },
+        {
+          "count": 5,
+          "effect": "120% On/Off-Field Strength and 60% SPD conversion."
+        }
+      ]
+    },
+    {
+      "id": "galactic-voyager",
+      "name": "Galactic Voyager",
+      "type": "faction",
+      "effect": "Members boost selected squad stats. The bonus increases with each Galactic Voyager on the field; Galactic Voyager members receive double the boost.",
+      "members": [
+        "boothill",
+        "fugue",
+        "natasha",
+        "the-herta",
+        "luocha",
+        "aventurine",
+        "clara"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "100% bonus."
+        },
+        {
+          "count": 2,
+          "effect": "120% bonus."
+        },
+        {
+          "count": 3,
+          "effect": "140% bonus."
+        },
+        {
+          "count": 4,
+          "effect": "170% bonus."
+        },
+        {
+          "count": 5,
+          "effect": "200% bonus."
+        },
+        {
+          "count": 6,
+          "effect": "240% bonus."
+        },
+        {
+          "count": 7,
+          "effect": "290% bonus."
+        },
+        {
+          "count": 8,
+          "effect": "350% bonus."
+        }
+      ]
+    },
+    {
+      "id": "little-giant",
+      "name": "Little Giant",
+      "type": "faction",
+      "effect": "Increases damage enemies take and reduces damage they deal. Bond stacks increase Height and improve its effects.",
+      "members": [
+        "cerydra",
+        "sparkle",
+        "fu-xuan",
+        "huohuo",
+        "tribbie"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "1 Height; enemies take 12% more and deal 6% less DMG."
+        },
+        {
+          "count": 3,
+          "effect": "2 Height; enemies take 24% more and deal 12% less."
+        },
+        {
+          "count": 4,
+          "effect": "3 Height; enemies take 36% more and deal 18% less."
+        },
+        {
+          "count": 5,
+          "effect": "4 Height; enemies take 48% more and deal 24% less."
+        },
+        {
+          "count": 6,
+          "effect": "6 Height; enemies take 60% more and deal 30% less."
+        }
+      ]
+    },
+    {
+      "id": "girls-band",
+      "name": "Girls Band",
+      "type": "faction",
+      "effect": "Activates only with exactly 1 or 4 Girls Band characters on the field. Each member supplies a unique squad effect.",
+      "members": [
+        "sparxie",
+        "robin",
+        "rappa",
+        "serval"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Solo: gain that member's effect."
+        },
+        {
+          "count": 4,
+          "effect": "Full ensemble: all members provide triple effects."
+        }
+      ]
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "type": "school",
+      "effect": "Increases Lucky Strike Rate. Generates a Combo Tile that provides Basic ATK/Skill DMG Amplification and Combo Rate. First Basic ATK or Skill consumes Combo Rate for an extra turn.",
+      "members": [
+        "anaxa",
+        "cerydra",
+        "bailu",
+        "sunday",
+        "jingliu",
+        "hanya",
+        "aglaea"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "10% Combo Rate."
+        },
+        {
+          "count": 4,
+          "effect": "20% Combo Rate; off-field Combo Tile; extra-turn attack deals 30% original DMG as True DMG."
+        },
+        {
+          "count": 6,
+          "effect": "30% Combo Rate; extra-turn True DMG rises to 60%."
+        },
+        {
+          "count": 8,
+          "effect": "40% Combo Rate; extra-turn True DMG rises to 90%."
+        }
+      ]
+    },
+    {
+      "id": "follow-up-atk",
+      "name": "Follow-Up ATK",
+      "type": "school",
+      "effect": "Enemy damage accumulates KO Value toward Execution. Members gain On/Off-Field Strength and accumulate additional KO Value when they attack.",
+      "members": [
+        "march-7th-the-hunt",
+        "topaz-and-numby",
+        "robin",
+        "feixiao",
+        "aventurine",
+        "tribbie",
+        "ashveil"
+      ],
+      "thresholds": [
+        {
+          "count": 3,
+          "effect": "20% of damage taken by enemies accumulates as KO Value."
+        },
+        {
+          "count": 5,
+          "effect": "30% accumulation."
+        },
+        {
+          "count": 7,
+          "effect": "50% accumulation; KO deals Quantum Additional DMG equal to 800% base DMG to adjacent targets."
+        },
+        {
+          "count": 10,
+          "effect": "100% accumulation; 1600% adjacent multiplier; each KO target triggers 3000% base Quantum DMG to all enemies."
+        }
+      ]
+    },
+    {
+      "id": "dot",
+      "name": "DoT",
+      "type": "school",
+      "effect": "Increases DoT Amplification and summons Crimson Thorns. It applies random DoT and finalizes enemy DoTs. Ally DoT application increases its finalization multiplier and advances its action. Squad gains DMG Mitigation.",
+      "members": [
+        "black-swan",
+        "guinaifen",
+        "hysilens",
+        "natasha",
+        "jiaoqiu",
+        "serval",
+        "kafka"
+      ],
+      "thresholds": [
+        {
+          "count": 3,
+          "effect": "Crimson Thorns attacks all enemies, applies random DoT and finalizes DoTs; each ally DoT application adds 40% finalization multiplier and 5% action advance; squad gains 20% DMG Mitigation."
+        },
+        {
+          "count": 5,
+          "effect": "Crimson Thorns reaches 300 SPD."
+        },
+        {
+          "count": 7,
+          "effect": "Crimson Thorns also deals one instance of applied DoT damage on its action."
+        },
+        {
+          "count": 9,
+          "effect": "Crimson Thorns reaches 500 SPD, 2000% base DMG multiplier and 600% calculation multiplier."
+        }
+      ]
+    },
+    {
+      "id": "aoe-atk",
+      "name": "AoE ATK",
+      "type": "school",
+      "effect": "Increases member DMG Amplification and creates Soul, which transfers damage for the enemy with the highest Max HP.",
+      "members": [
+        "lingsha",
+        "welt",
+        "the-herta",
+        "cipher",
+        "acheron",
+        "mortenax-blade",
+        "jade"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Soul damage-transfer efficiency 15%."
+        },
+        {
+          "count": 4,
+          "effect": "20% transfer; bosses take 50% more DMG."
+        },
+        {
+          "count": 6,
+          "effect": "25% transfer; Soul records 35% of non-True DMG received, increased by 100% per target hit. Soul acts at 300 SPD or on defeat to deal recorded True DMG across enemies; bosses take 50% more."
+        },
+        {
+          "count": 8,
+          "effect": "30% transfer; recorded ratio 50%; bosses take 50% more."
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "name": "Break",
+      "type": "school",
+      "effect": "Increases Break DMG and SPD Amplification. Enemies gain Multi-Toughness bars; each depleted bar triggers Weakness Break DMG again.",
+      "members": [
+        "boothill",
+        "fugue",
+        "firefly",
+        "rappa",
+        "the-dahlia",
+        "xueyi"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Multi-Toughness bar starts at 60% of initial Toughness; each subsequent bar grows by 130%, capped at 400%."
+        },
+        {
+          "count": 4,
+          "effect": "Bar starts at 52%."
+        },
+        {
+          "count": 6,
+          "effect": "Bar starts at 44%."
+        },
+        {
+          "count": 8,
+          "effect": "Bar starts at 36%."
+        }
+      ]
+    },
+    {
+      "id": "elation",
+      "name": "Elation",
+      "type": "school",
+      "effect": "Increases Elation members' Lucky Strike Rate and SPD Amplification. Summons Aha during preparation with three random basic equipment pieces. Aha equipment can be upgraded; Aha Items can appear in the Store and Aha participates in Aha Instant.",
+      "members": [
+        "sparxie",
+        "sparkle",
+        "silver-wolf-lv-999",
+        "yao-guang",
+        "aeon-star-aha",
+        "aventurine-waveflair"
+      ],
+      "thresholds": [
+        {
+          "count": 3,
+          "effect": "Summon Aha and activate the Elation benefits."
+        },
+        {
+          "count": 5,
+          "effect": "2-star Aha, 2 equipment slots; Aha Items appear."
+        },
+        {
+          "count": 6,
+          "effect": "3-star Aha, 3 equipment slots and more Aha Items."
+        },
+        {
+          "count": 8,
+          "effect": "4-star Aha, 4 equipment slots and high chance of Prismatic crystal ore."
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "name": "Counter",
+      "type": "school",
+      "effect": "On-field Counter member with the most equipment becomes Counter King, attracts attacks and deals Counter DMG. Each off-field Counter member grants 30% DMG Amplification and 10% HP Amplification to the King. Counter members can Provoke enemies.",
+      "members": [
+        "mydei",
+        "yunli",
+        "fu-xuan",
+        "blade",
+        "clara"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "500% base Counter DMG; Provoke increases all enemy damage taken by 20%."
+        },
+        {
+          "count": 4,
+          "effect": "800% Counter DMG; Provoke increases damage taken by 40%."
+        },
+        {
+          "count": 6,
+          "effect": "1200% Counter DMG; Provoke increases damage taken by 80%."
+        }
+      ]
+    },
+    {
+      "id": "summon",
+      "name": "Summon",
+      "type": "school",
+      "effect": "Increases members' On/Off-Field Strength and grants 20% HP Amplification. Activates Summon-exclusive Character Empowerment, enhanced by Summon Power.",
+      "members": [
+        "evernight",
+        "jing-yuan",
+        "robin-summeretto",
+        "castorice",
+        "cyrene",
+        "hyacine"
+      ],
+      "thresholds": [
+        {
+          "count": 2
+        },
+        {
+          "count": 4
+        },
+        {
+          "count": 6
+        },
+        {
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "type": "school",
+      "effect": "Squad gains 10% DMG Amplification and accumulates Charge after Ultimates. At 5 Charge, Energy members immediately activate their Ultimates and gain extra DMG Amplification.",
+      "members": [
+        "evanescia",
+        "robin-summeretto",
+        "trailblazer-elation",
+        "himeko-nova",
+        "huohuo"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Activate Ultimates of 2 Energy characters; Energy members gain 25% DMG Amplification."
+        },
+        {
+          "count": 4,
+          "effect": "Activate all Energy Ultimates; members gain 50% DMG Amplification."
+        },
+        {
+          "count": 6,
+          "effect": "Activate all squad Ultimates; Energy members gain 100% DMG Amplification."
+        }
+      ]
+    },
+    {
+      "id": "heal",
+      "name": "Heal",
+      "type": "school",
+      "effect": "Increases squad DMG Mitigation and Heal members' Healing Strength.",
+      "members": [
+        "lingsha",
+        "bailu",
+        "natasha",
+        "luocha",
+        "huohuo",
+        "hyacine"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "12% DMG Mitigation and increased Healing Strength."
+        },
+        {
+          "count": 4,
+          "effect": "Additional 12% DMG Mitigation and increased Healing Strength."
+        },
+        {
+          "count": 6,
+          "effect": "Additional 12% DMG Mitigation and increased Healing Strength."
+        }
+      ]
+    },
+    {
+      "id": "defender",
+      "name": "Defender",
+      "type": "school",
+      "effect": "Increases squad Shield Strength. After a Defender uses Ultimate, heals on-field allies based on the unit's Max HP and DEF.",
+      "members": [
+        "pearl",
+        "fu-xuan",
+        "aventurine"
+      ],
+      "thresholds": [
+        {
+          "count": 2,
+          "effect": "Ultimate heal scales with 50% Max HP + 100% DEF."
+        },
+        {
+          "count": 3,
+          "effect": "Ultimate heal scales with 90% Max HP + 160% DEF."
+        }
+      ]
+    },
+    {
+      "id": "twin-dragons-call",
+      "name": "Twin Dragons' Call",
+      "type": "independent",
+      "effect": "Imbibitor Lunae summons an off-field Permansor Terrae of the same star rating and copies equipment effects. Their actions charge a combined attack that damages enemies and provides Shields.",
+      "members": [
+        "dan-heng-imbibitor-lunae",
+        "dan-heng-permansor-terrae"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Summons Permansor Terrae when combat starts."
+        },
+        {
+          "count": 2,
+          "effect": "Permansor Terrae can equip 1/2/3 pieces at 1/2/3 stars."
+        }
+      ]
+    },
+    {
+      "id": "flame-reaver",
+      "name": "Flame Reaver",
+      "type": "independent",
+      "effect": "Drag a character to Phainon during preparation to convert them into Coreflame and permanently gain Torchflame points. Chrysos Heirs yield 30% extra. In combat, Flame Reaver can steal Max Challenge progress and trigger Apocalypse at the limit.",
+      "members": [
+        "phainon"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Convert one character during each preparation phase; Chrysos Heirs yield 30% extra."
+        }
+      ]
+    },
+    {
+      "id": "galaxy-ranger",
+      "name": "Galaxy Ranger",
+      "type": "independent",
+      "effect": "When Ashveil is on the field, designate one on-field character as Galaxy Ranger. Star rating increases that character's DMG and SPD Amplification.",
+      "members": [
+        "ashveil"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Appoint one on-field character."
+        },
+        {
+          "count": 2,
+          "effect": "Each Galaxy Ranger provides 12% DMG and SPD Amplification; 2/3/4-star characters provide 2/4/8 times the amount."
+        }
+      ]
+    },
+    {
+      "id": "black-market-manager",
+      "name": "Black Market Manager",
+      "type": "independent",
+      "effect": "Jade opens a Black Market Store. It sells one signature item with unlimited purchases plus rotating items refreshed at each node.",
+      "members": [
+        "jade"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "1/2/3-star Jade sells 1/2/3 types of normal items refreshed with each node."
+        }
+      ]
+    },
+    {
+      "id": "ingenious-artificer",
+      "name": "Ingenious Artificer",
+      "type": "independent",
+      "effect": "Every two new nodes, Clara performs an enhanced modification on Svarog. The first modification occurs immediately; the first three can be triggered by entering one new node.",
+      "members": [
+        "clara"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Clara provides Svarog modification modules; each modification grants Clara 6% DMG Amplification."
+        }
+      ]
+    },
+    {
+      "id": "master-of-phantasia",
+      "name": "Master of Phantasia",
+      "type": "independent",
+      "effect": "Aeon ★ Aha accumulates Phantasmoon Power and increases cost. Total star rating of Phantasmoon Games or Elation characters helps Aha ascend to a 7-cost Aeon of Elation, improving Store miracles and Aha items.",
+      "members": [
+        "aeon-star-aha"
+      ],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "When Aha increases cost, Aha's Store miracle also gains strength."
+        }
+      ]
+    },
+    {
+      "id": "joint-follow-up-atk",
+      "name": "Joint Follow-Up ATK",
+      "type": "independent",
+      "effect": "Only affects Follow-Up ATK characters.",
+      "members": [],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "After acting, 15% chance to advance action by 100%."
+        },
+        {
+          "count": 2,
+          "effect": "Accumulated KO Value becomes 200% of its original value."
+        }
+      ]
+    },
+    {
+      "id": "four-dimensional-frenzy",
+      "name": "Four-Dimensional Frenzy",
+      "type": "independent",
+      "effect": "Only affects 4-cost characters.",
+      "members": [],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Gain 15% DMG Amplification, SPD Amplification, On/Off-Field Strength, Lucky Strike Rate and Lucky Strike DMG."
+        },
+        {
+          "count": 2,
+          "effect": "Gain one 4-Cost Employment Contract in each node."
+        }
+      ]
+    },
+    {
+      "id": "star-hunt-oath",
+      "name": "Star Hunt Oath",
+      "type": "independent",
+      "effect": "Grants bonus stats based on other characters in the same row.",
+      "members": [],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Other characters in the same row grant this character 5% DMG and SPD Amplification; 2/3/4-star characters provide 2/4/8 times the bonus."
+        },
+        {
+          "count": 2,
+          "effect": "All characters on the field can provide buffs for this character."
+        }
+      ]
+    },
+    {
+      "id": "deliverer",
+      "name": "Deliverer",
+      "type": "independent",
+      "effect": "A character becomes Deliverer.",
+      "members": [],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Gains all non-independent Bond effects activated by on-field characters, without changing the number of characters needed to activate those Bonds."
+        }
+      ]
+    },
+    {
+      "id": "apprenticeship",
+      "name": "Apprenticeship",
+      "type": "independent",
+      "effect": "Select another character on the field as Shifu.",
+      "members": [],
+      "thresholds": [
+        {
+          "count": 1,
+          "effect": "Benefits from the Shifu's non-independent Bond effect."
+        }
+      ]
+    }
+  ]
 }
